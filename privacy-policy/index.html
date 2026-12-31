@@ -9,7 +9,6 @@
     :root {
       --bg: #F6F8FC;
       --surface: #FFFFFF;
-      --surface-soft: #F1F5FB;
       --ink: #0F172A;
       --muted: #475569;
       --subtle: #64748B;
@@ -18,7 +17,6 @@
       --blue-border: #DBEAFE;
       --border: #E2E8F0;
       --radius-xl: 26px;
-      --radius-lg: 18px;
       --radius-pill: 999px;
       --shadow: 0 14px 36px rgba(15, 23, 42, 0.06);
     }
@@ -60,20 +58,14 @@
       display: inline-flex; align-items: center;
       padding: 5px 11px; border-radius: var(--radius-pill);
       background: var(--blue-soft); border: 1px solid var(--blue-border);
-      color: var(--blue); font-size: 12px; font-weight: 700; margin-bottom: 14px;
+      color: var(--blue); font-size: 12px; font-weight: 700; margin-bottom: 12px;
     }
-    h1 { font-size: 25px; letter-spacing: -0.03em; line-height: 1.25; margin-bottom: 10px; }
-    h2 { font-size: 17px; letter-spacing: -0.015em; margin-bottom: 10px; }
+    h1 { font-size: 25px; letter-spacing: -0.03em; line-height: 1.25; margin-bottom: 8px; }
+    h2 { font-size: 16.5px; letter-spacing: -0.015em; margin-bottom: 10px; }
     p, li { color: var(--muted); font-size: 14.5px; }
-    p + p { margin-top: 10px; }
-    ul { padding-left: 18px; display: grid; gap: 7px; }
-    .meta-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 10px; margin-top: 16px; padding: 14px;
-      background: var(--surface-soft); border-radius: var(--radius-lg); border: 1px solid var(--border);
-    }
-    .meta-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; color: var(--subtle); }
-    .meta-value { font-size: 13.5px; font-weight: 600; color: var(--ink); margin-top: 2px; }
+    p + p { margin-top: 9px; }
+    ul { padding-left: 18px; display: grid; gap: 6px; }
+    .meta-line { font-size: 13px; color: var(--subtle); font-weight: 600; margin-top: 10px; }
     .highlight {
       margin-top: 12px; padding: 13px 15px; border-radius: 14px;
       background: var(--blue-soft); border: 1px solid var(--blue-border);
@@ -108,77 +100,75 @@
         <span class="badge">Gizlilik Politikası · 31 Aralık 2026</span>
         <h1>Flamingo Gizlilik Politikası</h1>
         <p>
-          Bu politika, <strong>Flamingo</strong> (<strong>com.flamingomap.app</strong>) mobil uygulamasında
-          kişisel verilerin nasıl işlendiğini, korunduğunu ve silindiğini özetler.
+          Bu politika, <strong>Flamingo</strong> mobil uygulamasında kişisel verilerin nasıl işlendiğini,
+          korunduğunu ve silindiğini açıklar.
         </p>
-        <div class="meta-grid">
-          <div>
-            <div class="meta-label">Uygulama</div>
-            <div class="meta-value">Flamingo (com.flamingomap.app)</div>
-          </div>
-          <div>
-            <div class="meta-label">Sorumlu</div>
-            <div class="meta-value">Flamingo</div>
-          </div>
-          <div>
-            <div class="meta-label">İletişim</div>
-            <div class="meta-value">flamingomap.app@gmail.com</div>
-          </div>
-        </div>
+        <div class="meta-line">Flamingo (com.flamingomap.app) · flamingomap.app@gmail.com</div>
       </section>
 
       <section class="card">
         <h2>1. İşlenen Veriler</h2>
         <ul>
-          <li><strong>Hesap ve Profil:</strong> Google veya e-posta doğrulama koduyla giriş, ad, kullanıcı adı, isteğe bağlı profil/grup fotoğrafı ve uygulama tercihleri.</li>
-          <li><strong>Konum:</strong> Onayladığın gruplarla canlı harita paylaşımı, kayıtlı yer işaretleri (Ev/İş/Okul) varış-ayrılış uyarıları, sürüş bilgisi ve acil durum (SOS) bildirimi için işlenir. İstediğinde <em>Hayalet Mod</em> ile paylaşımı durdurabilir veya yaklaşık konum seçebilirsin.</li>
-          <li><strong>Mikrofon (SOS Çevre Sesi):</strong> Yalnızca sen SOS sinyali başlattığında, seçtiğin kişi veya grupların çevredeki durumu duyabilmesi için kısa ses klipleri kaydedilir. SOS iptal edildiğinde sunucudan otomatik silinir.</li>
-          <li><strong>Bildirimler ve Cihaz Bilgisi:</strong> SOS, üye zil sesi, varış-ayrılış, sürüş, düşük pil, grup davetleri ve Pano bildirimlerini iletmek için bildirim belirteci ile pil/şarj durumu kullanılır.</li>
-          <li><strong>Fiziksel Aktivite:</strong> Günlük adım sayısı, yürüyüş/sürüş algılama ve isteğe bağlı sürüş uyarıları için kullanılır.</li>
-          <li><strong>Kamera ve Galeri:</strong> Yalnızca sen seçtiğinde profil/grup fotoğrafı veya Pano görseli eklemek için kullanılır.</li>
-          <li><strong>Rehber:</strong> Tanıdıklarını bulmak için telefon numaraları <strong>cihaz içinde SHA-256 özetine (hash)</strong> dönüştürülür; ham numaralar sunucuya gönderilmez.</li>
-          <li><strong>Pano:</strong> Grup içinde paylaştığın not ve çizimler yalnızca ilgili grup üyelerine görünür.</li>
+          <li><strong>Hesap ve profil:</strong> Google veya e-posta doğrulama koduyla giriş, ad, kullanıcı adı, isteğe bağlı profil/grup fotoğrafı ve tercihler.</li>
+          <li><strong>Konum ve arka plan konumu:</strong> Onayladığın gruplarla canlı harita paylaşımı, varış-ayrılış uyarıları, sürüş bilgisi ve acil durum (SOS) için işlenir. İstediğinde <em>Hayalet Mod</em> ile durdurulabilir.</li>
+          <li><strong>Mikrofon (yalnızca aktif SOS):</strong> Yalnızca sen SOS sinyali başlattığında, seçili kişilerin çevredeki durumu duyabilmesi için kısa ses klipleri kaydedilir ve SOS kapatıldığında otomatik silinir.</li>
+          <li><strong>Kamera ve fotoğraf:</strong> Yalnızca sen seçtiğinde profil/grup fotoğrafı veya Pano görseli yüklemek için kullanılır.</li>
+          <li><strong>Rehber (SHA-256 hash):</strong> Tanıdıklarını bulmak için telefon numaraları cihazda <strong>SHA-256 özetine (hash)</strong> çevrilir; ham numaralar sunucuya gönderilmez.</li>
+          <li><strong>Grup/Pano ve cihaz bilgileri:</strong> Grup içi Pano içerikleri, bildirim belirteci, pil/şarj durumu, adım ve hareket/sürüş verisi.</li>
         </ul>
         <div class="highlight">
-          <strong>Arka Plan Konumu:</strong> Flamingo, yalnızca onayladığın gruplarla canlı harita, son 24 saatlik rota geçmişi, varış-ayrılış ve SOS uyarıları paylaşabilmek için <strong>uygulama kapalıyken veya kullanılmıyorken de</strong> konum verisini kullanır. Bu izni dilediğin an telefon ayarlarından veya <em>Profil → İzinler</em> ekranından kapatabilirsin.
+          <strong>Arka Plan Konumu:</strong> Flamingo, yalnızca onayladığın gruplarla canlı harita, son 24 saatlik rota geçmişi, varış-ayrılış ve SOS uyarıları paylaşabilmek için <strong>uygulama kapalıyken veya kullanılmıyorken de</strong> konum verisini kullanır. Bu izni dilediğin an cihaz ayarlarından veya <em>Profil → İzinler</em> ekranından kapatabilirsin.
         </div>
       </section>
 
       <section class="card">
-        <h2>2. Üçüncü Taraf Hizmetler</h2>
-        <p>Verilerin satılmaz. Hizmetin çalışması için yalnızca gerekli altyapı sağlayıcıları kullanılır:</p>
+        <h2>2. Hukuki Sebepler ve Amaç</h2>
+        <p>Kişisel veriler KVKK ve GDPR kapsamında aşağıdaki hukuki sebeplerle işlenir:</p>
         <ul>
-          <li><strong>Google Maps Platform &amp; Harita Hizmetleri:</strong> Harita görüntüleme ve adres arama.</li>
-          <li><strong>Firebase Cloud Messaging (Google):</strong> Anlık bildirim, üye zil sesi ve SOS teslimatı.</li>
-          <li><strong>Google AdMob:</strong> İsteğe bağlı ödüllü reklamlar. Reklam verileri Google’ın gizlilik politikasına tabidir: <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
-          <li><strong>Bulut Barındırma ve E-posta Doğrulama:</strong> Hesap oturumu, şifreli veri saklama, canlı senkronizasyon ve doğrulama kodu e-postalarının gönderimi.</li>
+          <li><strong>Sözleşmenin ifası:</strong> Hesap oluşturma, grup haritası, Pano ve temel uygulama özelliklerinin sunulması.</li>
+          <li><strong>Açık rıza:</strong> Arka plan konumu, aktif SOS çevre sesi, rehber eşleştirme ve kişiselleştirilmiş reklamlar.</li>
+          <li><strong>Meşru menfaat:</strong> Hesap güvenliği, hata giderme ve kötüye kullanımın önlenmesi.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>3. Güvenlik ve Saklama Süresi</h2>
+        <h2>3. Üçüncü Taraf Hizmetler ve Yurt Dışı Aktarım</h2>
+        <p>Kişisel verilerin satılmaz. Hizmetin çalışması için yalnızca gerekli sağlayıcılarla paylaşım yapılır:</p>
         <ul>
-          <li>Tüm bağlantılar şifreli (HTTPS/TLS) olarak iletilir ve verilere yalnızca yetkili kullanıcılar erişebilir.</li>
-          <li>Rota geçmişi en fazla <strong>24 saat</strong> tutulur; dilediğin an kapatılabilir veya temizlenebilir.</li>
-          <li>SOS çevre sesi klipleri SOS kapatıldığında otomatik silinir.</li>
+          <li><strong>Google Hizmetleri (Google Maps, Firebase Cloud Messaging, Google AdMob):</strong> Harita görüntüleme, anlık bildirim/SOS teslimatı ve isteğe bağlı ödüllü reklamlar. Google’ın gizlilik politikası: <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+          <li><strong>Bulut barındırma ve e-posta doğrulama sağlayıcıları:</strong> Oturum yönetimi, şifreli veri saklama ve doğrulama kodu e-postalarının gönderimi.</li>
+        </ul>
+        <p>
+          <strong>Reklam Kimliği (AdMob):</strong> Google AdMob, reklam gösterimi ve ölçümü için cihazın Reklam Kimliği ve
+          etkileşim verilerini kullanabilir. Kişiselleştirilmiş reklamları cihazında <em>Ayarlar → Google → Reklamlar</em>
+          bölümünden kapatabilirsin.
+        </p>
+        <p>
+          <strong>Yurt dışına aktarım:</strong> Bulut barındırma, e-posta doğrulama ve Google hizmetleri nedeniyle
+          verilerin bulunduğun ülke dışındaki sunucularda, uygun güvenlik önlemleri altında işlenebilir.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Güvenlik, Saklama Süresi ve Silme</h2>
+        <ul>
+          <li>Tüm veri iletişimi şifreli (HTTPS/TLS) olarak yapılır ve yalnızca yetkili kullanıcılar erişebilir.</li>
+          <li>Rota geçmişi en fazla <strong>24 saat</strong> tutulur; ayarlardan kapatılabilir veya temizlenebilir.</li>
+          <li>SOS çevre sesi klipleri SOS iptal edildiğinde sunucudan otomatik silinir.</li>
           <li>Hesap silindiğinde aktif kayıtlar anında kaldırılır; şifreli yedekler en fazla <strong>30 gün</strong> içinde temizlenir.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>4. Hakların (KVKK / GDPR) ve Hesap Silme</h2>
+        <h2>5. Hakların ve Çocukların Gizliliği</h2>
         <p>
-          Konum paylaşımını kapatabilir, verilerini indirebilir (<strong>Profil → Hesap → Verilerimi indir</strong>) ve
-          hesabını uygulama içinden veya <a class="inline" href="../account-deletion/">Hesap ve Veri Silme</a>
-          sayfasından kalıcı olarak silebilirsin.
+          KVKK ve GDPR kapsamında verilerine erişme, düzeltme, indirme (<strong>Profil → Hesap → Verilerimi indir</strong>),
+          verdiğin rızayı dilediğin an geri çekme, hesabını silme (<a class="inline" href="../account-deletion/">Hesap ve Veri Silme</a>)
+          ve yetkili veri koruma kurumuna (Türkiye’de KVKK Kurumu, AB’de yerel denetim otoritesi) başvurma hakkına sahipsin.
         </p>
-      </section>
-
-      <section class="card">
-        <h2>5. Çocukların Gizliliği ve İletişim</h2>
         <p>
-          Flamingo 13 yaş altındaki çocuklara yönelik değildir ve bilerek veri toplamaz. Politika güncellemeleri bu
-          sayfada yayınlanır. Soruların için: <strong>flamingomap.app@gmail.com</strong>
+          Flamingo <strong>13 yaş altındaki</strong> çocuklara yönelik değildir ve bilerek veri toplamaz.
+          Güncellemeler bu sayfada yayınlanır. İletişim: <strong>flamingomap.app@gmail.com</strong>
         </p>
       </section>
     </main>
@@ -189,77 +179,73 @@
         <span class="badge">Privacy Policy · December 31, 2026</span>
         <h1>Flamingo Privacy Policy</h1>
         <p>
-          This policy explains how <strong>Flamingo</strong> (<strong>com.flamingomap.app</strong>) processes,
-          protects, and deletes personal data.
+          This policy explains how <strong>Flamingo</strong> processes, protects, and deletes personal data.
         </p>
-        <div class="meta-grid">
-          <div>
-            <div class="meta-label">App</div>
-            <div class="meta-value">Flamingo (com.flamingomap.app)</div>
-          </div>
-          <div>
-            <div class="meta-label">Controller</div>
-            <div class="meta-value">Flamingo</div>
-          </div>
-          <div>
-            <div class="meta-label">Contact</div>
-            <div class="meta-value">flamingomap.app@gmail.com</div>
-          </div>
-        </div>
+        <div class="meta-line">Flamingo (com.flamingomap.app) · flamingomap.app@gmail.com</div>
       </section>
 
       <section class="card">
         <h2>1. Data We Process</h2>
         <ul>
-          <li><strong>Account &amp; Profile:</strong> Google or email verification code sign-in, display name, username, optional profile/group photo, and app preferences.</li>
-          <li><strong>Location:</strong> Used for live group map sharing, saved place (Home/Work/School) arrival/departure alerts, driving status, and SOS alerts. You can pause sharing via <em>Ghost Mode</em> or select approximate location at any time.</li>
-          <li><strong>Microphone (SOS Ambient Audio):</strong> Short audio clips are recorded <em>only</em> when you trigger an SOS alert so selected recipients can hear your surroundings. Clips are automatically deleted when SOS is cancelled.</li>
-          <li><strong>Notifications &amp; Device Info:</strong> Push notification tokens and battery/charging status are used to deliver SOS, member ring, place, driving, low-battery, invite, and Pano alerts.</li>
-          <li><strong>Physical Activity:</strong> Used for daily step counts, walking/driving detection, and optional driving alerts.</li>
-          <li><strong>Camera &amp; Gallery:</strong> Used only when you choose to add a profile/group photo or Pano image.</li>
-          <li><strong>Contacts:</strong> Phone numbers are converted to <strong>on-device SHA-256 hashes</strong> to find known contacts; raw numbers are never uploaded.</li>
-          <li><strong>Pano:</strong> Notes and drawings posted to a group board are visible only to members of that group.</li>
+          <li><strong>Account &amp; profile:</strong> Google or email verification code sign-in, display name, username, optional profile/group photo, and preferences.</li>
+          <li><strong>Location &amp; background location:</strong> Used for live group map sharing, arrival/departure alerts, driving status, and SOS alerts. Can be paused anytime via <em>Ghost Mode</em>.</li>
+          <li><strong>Microphone (active SOS only):</strong> Short audio clips are recorded only while you activate SOS so selected recipients can hear your surroundings, and are automatically deleted when SOS ends.</li>
+          <li><strong>Camera &amp; photos:</strong> Used only when you choose to add a profile/group photo or Pano image.</li>
+          <li><strong>Contacts (SHA-256 hash):</strong> Phone numbers are converted to on-device <strong>SHA-256 hashes</strong> to find known contacts; raw numbers are never uploaded.</li>
+          <li><strong>Group/Pano &amp; device info:</strong> Shared Pano content, push notification tokens, battery/charging state, steps, and motion/driving data.</li>
         </ul>
         <div class="highlight">
-          <strong>Background Location:</strong> Flamingo uses location data to provide live map sharing, 24-hour route history, arrival/departure alerts, and SOS alerts with approved groups <strong>even when the app is closed or not in use</strong>. You can turn this off anytime in device settings or under <em>Profile → Permissions</em>.
+          <strong>Background Location:</strong> Flamingo uses location data to enable live map sharing, 24-hour route history, arrival/departure alerts, and SOS alerts with approved groups <strong>even when the app is closed or not in use</strong>. You can turn this off anytime in device settings or under <em>Profile → Permissions</em>.
         </div>
       </section>
 
       <section class="card">
-        <h2>2. Third-Party Services</h2>
-        <p>We do not sell your data. We rely only on essential service providers:</p>
+        <h2>2. Legal Bases &amp; Purposes</h2>
+        <p>Under GDPR and KVKK, we process personal data based on:</p>
         <ul>
-          <li><strong>Google Maps Platform &amp; Map Services:</strong> Map rendering and address lookup.</li>
-          <li><strong>Firebase Cloud Messaging (Google):</strong> Push notifications, member ring, and SOS delivery.</li>
-          <li><strong>Google AdMob:</strong> Optional rewarded ads, subject to Google’s privacy policy: <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
-          <li><strong>Cloud Hosting &amp; Email Verification:</strong> Authentication, encrypted storage, realtime sync, and verification code emails.</li>
+          <li><strong>Contract performance:</strong> Account operation, group map, Pano, and core app features.</li>
+          <li><strong>Explicit consent:</strong> Background location, active SOS ambient audio, contact hash matching, and personalized ads.</li>
+          <li><strong>Legitimate interest:</strong> Security, reliability, and abuse prevention.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>3. Security and Retention</h2>
+        <h2>3. Third-Party Services &amp; International Transfers</h2>
+        <p>We do not sell your personal data. We share data only with essential service providers:</p>
         <ul>
-          <li>All traffic is encrypted (HTTPS/TLS) and accessible only to authorized users.</li>
-          <li>Route history is stored for up to <strong>24 hours</strong> and can be disabled or cleared anytime.</li>
-          <li>SOS ambient audio clips are automatically deleted when SOS ends.</li>
+          <li><strong>Google Services (Google Maps, Firebase Cloud Messaging, Google AdMob):</strong> Map display, push notification/SOS delivery, and optional rewarded ads. Google’s Privacy Policy: <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+          <li><strong>Cloud hosting &amp; email verification providers:</strong> Authentication, encrypted storage, and verification code emails.</li>
+        </ul>
+        <p>
+          <strong>Advertising ID (AdMob):</strong> Google AdMob may use your device’s Advertising ID and interaction data
+          to serve and measure ads. You can opt out of personalized ads in <em>Settings → Google → Ads</em>.
+        </p>
+        <p>
+          <strong>International transfers:</strong> Cloud hosting, email verification, and Google services may process
+          data on servers outside your country with appropriate safeguards.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Security, Retention &amp; Deletion</h2>
+        <ul>
+          <li>All traffic is encrypted (HTTPS/TLS) and restricted to authorized users.</li>
+          <li>Route history is kept for up to <strong>24 hours</strong> and can be disabled or cleared anytime.</li>
+          <li>SOS ambient audio clips are automatically deleted when SOS is cancelled.</li>
           <li>Deleting your account removes active records immediately; encrypted backups expire within <strong>30 days</strong>.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>4. Your Rights (GDPR / KVKK) &amp; Deletion</h2>
+        <h2>5. Your Rights &amp; Children’s Privacy</h2>
         <p>
-          You can disable location sharing, export your data (<strong>Profile → Account → Export data</strong>), and
-          permanently delete your account inside the app or via our
-          <a class="inline" href="../account-deletion/">Account &amp; Data Deletion</a> page.
+          Under GDPR and KVKK, you have the right to access, correct, export (<strong>Profile → Account → Export data</strong>),
+          withdraw consent at any time, delete your account (<a class="inline" href="../account-deletion/">Account &amp; Data Deletion</a>),
+          and lodge a complaint with your local data protection authority.
         </p>
-      </section>
-
-      <section class="card">
-        <h2>5. Children’s Privacy &amp; Contact</h2>
         <p>
-          Flamingo is not directed to children under 13 and does not knowingly collect their data. Updates are posted
-          on this page. Contact: <strong>flamingomap.app@gmail.com</strong>
+          Flamingo is not directed to children under <strong>13</strong> and does not knowingly collect their data.
+          Updates are published on this page. Contact: <strong>flamingomap.app@gmail.com</strong>
         </p>
       </section>
     </main>
