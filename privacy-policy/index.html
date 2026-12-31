@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flamingo — Gizlilik Politikası / Privacy Policy</title>
+  <meta name="description" content="Flamingo mobil uygulaması Gizlilik Politikası (KVKK, GDPR ve Google Play uyumlu)." />
+  <style>
+    :root {
+      --bg: #F6F8FC;
+      --surface: #FFFFFF;
+      --surface-soft: #F1F5FB;
+      --ink: #0F172A;
+      --muted: #475569;
+      --subtle: #64748B;
+      --blue: #1C54FF;
+      --blue-soft: #EFF6FF;
+      --blue-border: #DBEAFE;
+      --border: #E2E8F0;
+      --radius-xl: 26px;
+      --radius-lg: 18px;
+      --radius-pill: 999px;
+      --shadow: 0 14px 36px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(28, 84, 255, 0.11), transparent 70%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 56px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; padding: 0 4px; gap: 12px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+    .brand-dot {
+      width: 34px; height: 34px; border-radius: 11px;
+      background: linear-gradient(135deg, #1C54FF 0%, #3B82F6 100%);
+      display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 17px;
+      box-shadow: 0 6px 16px rgba(28, 84, 255, 0.28);
+    }
+    .nav-links { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; font-size: 13px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover, .nav-links a.active { color: var(--blue); }
+    .lang-toggle { display: inline-flex; background: #E9EEF7; padding: 3px; border-radius: var(--radius-pill); gap: 2px; }
+    .lang-btn { border: none; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 700; padding: 6px 12px; border-radius: var(--radius-pill); cursor: pointer; }
+    .lang-btn.active { background: var(--surface); color: var(--blue); box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-flex; align-items: center;
+      padding: 5px 11px; border-radius: var(--radius-pill);
+      background: var(--blue-soft); border: 1px solid var(--blue-border);
+      color: var(--blue); font-size: 12px; font-weight: 700; margin-bottom: 14px;
+    }
+    h1 { font-size: 26px; letter-spacing: -0.03em; line-height: 1.25; margin-bottom: 10px; }
+    h2 { font-size: 17px; letter-spacing: -0.015em; margin-bottom: 10px; }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    p + p { margin-top: 10px; }
+    ul { padding-left: 18px; display: grid; gap: 7px; }
+    .meta-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px; margin-top: 16px; padding: 14px;
+      background: var(--surface-soft); border-radius: var(--radius-lg); border: 1px solid var(--border);
+    }
+    .meta-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; color: var(--subtle); }
+    .meta-value { font-size: 13.5px; font-weight: 600; color: var(--ink); margin-top: 2px; }
+    .highlight {
+      margin-top: 12px; padding: 13px 15px; border-radius: 14px;
+      background: var(--blue-soft); border: 1px solid var(--blue-border);
+      font-size: 13.5px; color: #1E3A8A;
+    }
+    a.inline { color: var(--blue); text-decoration: none; font-weight: 600; }
+    .footer { text-align: center; color: var(--subtle); font-size: 12.5px; margin-top: 22px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="../">
+        <span class="brand-dot">F</span>
+        <span>Flamingo</span>
+      </a>
+      <nav class="nav-links" aria-label="Links">
+        <a class="active" href="../privacy-policy/">Gizlilik</a>
+        <a href="../terms/">Koşullar</a>
+        <a href="../account-deletion/">Hesap Silme</a>
+      </nav>
+      <div class="lang-toggle" role="tablist" aria-label="Language">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <!-- TURKISH -->
+    <main id="content-tr">
+      <section class="card">
+        <span class="badge">Gizlilik Politikası · Son güncelleme: 31 Aralık 2026</span>
+        <h1>Flamingo Gizlilik Politikası</h1>
+        <p>
+          Bu gizlilik politikası, <strong>Flamingo</strong> mobil
+          uygulamasının (<strong>com.flamingomap.app</strong>) kişisel verileri nasıl topladığını, kullandığını,
+          sakladığını ve koruduğunu açıklar.
+        </p>
+        <div class="meta-grid">
+          <div>
+            <div class="meta-label">Uygulama</div>
+            <div class="meta-value">Flamingo (com.flamingomap.app)</div>
+          </div>
+          <div>
+            <div class="meta-label">Veri Sorumlusu</div>
+            <div class="meta-value">Flamingo</div>
+          </div>
+          <div>
+            <div class="meta-label">İletişim</div>
+            <div class="meta-value">flamingomap.app@gmail.com</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>1. Topladığımız Veriler ve Kullanılan İzinler</h2>
+        <ul>
+          <li><strong>Hesap ve Profil Bilgileri:</strong> Google ile Giriş veya e-posta doğrulama kodu (OTP) ile oluşturulan kimlik kaydı, e-posta adresi, ad, kullanıcı adı, isteğe bağlı profil/grup fotoğrafı ve uygulama tercihleri.</li>
+          <li><strong>Konum Verisi (Hassas, Yaklaşık ve Arka Plan):</strong> Grup haritasında canlı konum paylaşımı, kayıtlı yer işaretleri (Ev/İş/Okul) varış-ayrılış uyarıları, sürüş durumu, düşük pil uyarıları ve SOS çağrısı için konum verisi işlenir. Kullanıcı dilerse <em>Hayalet Mod</em> ile paylaşımı durdurabilir veya <em>~500m yaklaşık alan</em> seçeneğini kullanabilir.</li>
+          <li><strong>Mikrofon / SOS Çevre Sesi (<code>RECORD_AUDIO</code>):</strong> Yalnızca kullanıcı SOS düğmesine 5 saniye basılı tutarak acil durum sinyali başlattığında, seçili grup veya kişilerin çevredeki durumu duyabilmesi amacıyla kısa ses klipleri kaydedilir. SOS kapatıldığında bu ses klipleri sunucudan otomatik olarak silinir.</li>
+          <li><strong>Bildirimler ve Cihaz Belirteci (<code>POST_NOTIFICATIONS</code>):</strong> Acil durum (SOS), “Gördüm” yanıtları, üye zil sesi, varış-ayrılış, sürüş, düşük pil, grup davetleri ve Pano güncellemelerini iletmek için Firebase Cloud Messaging (FCM) cihaz token’ı saklanır.</li>
+          <li><strong>Fiziksel Aktivite ve Sürüş Güvenliği (<code>ACTIVITY_RECOGNITION</code>):</strong> Günlük adım sayısı, yürüyüş/araç algılama, sert fren ve aşırı hız gibi isteğe bağlı grup bildirimleri için kullanılır.</li>
+          <li><strong>Kamera ve Galeri (<code>CAMERA</code>):</strong> Yalnızca kullanıcının kendi seçimiyle profil/grup fotoğrafı eklemek ve Pano içeriklerine görsel yüklemek için kullanılır.</li>
+          <li><strong>Rehber (<code>READ_CONTACTS</code>):</strong> Tanıdıkları hızlı davet etmek için telefon numaraları <strong>cihaz içinde SHA-256 özetine (hash)</strong> dönüştürülür; ham telefon numaraları asla sunucularımıza gönderilmez veya saklanmaz.</li>
+          <li><strong>Pano İçerikleri:</strong> Grup üyelerinin karşılıklı olarak paylaştığı not, çizim ve pano öğeleri yalnızca ilgili grup üyelerine görünür.</li>
+          <li><strong>Cihaz ve Teknik Bilgiler:</strong> Pil yüzdesi, şarj durumu, işletim sistemi türü (Android/iOS) ve temel hata/güvenlik kayıtları.</li>
+        </ul>
+        <div class="highlight">
+          <strong>Arka Plan Konumu Açıklaması (<code>ACCESS_BACKGROUND_LOCATION</code> &amp; <code>FOREGROUND_SERVICE_LOCATION</code>):</strong>
+          Flamingo, yalnızca onayladığın gruplarla canlı harita, son 24 saatlik rota geçmişi, yer işareti varış-ayrılış ve SOS uyarıları paylaşabilmek için <strong>uygulama kapalıyken veya kullanılmıyorken de</strong> konum verisini toplar ve işler. Bu izni dilediğin an telefon ayarlarından veya <em>Profil → İzinler</em> ekranından kapatabilirsin.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Verileri Kullanma Amaçlarımız</h2>
+        <ul>
+          <li>Seçtiğin ve onayladığın aile/arkadaş gruplarıyla canlı harita ve durum bilgisi paylaşmak.</li>
+          <li>SOS acil durum uyarılarını, çevre sesini ve üye zil sesi çağrılarını seçili kişilere ulaştırmak.</li>
+          <li>Ev, İş ve Okul gibi yer işaretleri için varış/ayrılış ve sürüş/pil bildirimleri göndermek.</li>
+          <li>Kimlik doğrulama, hesap güvenliği ve kötüye kullanımın önlenmesini sağlamak.</li>
+          <li>İsteğe bağlı ödüllü reklamlar (Google AdMob) aracılığıyla uygulamanın ücretsiz kalmasını desteklemek.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Üçüncü Taraf Hizmet Sağlayıcılar</h2>
+        <p>Kişisel verilerinizi satmıyoruz. Hizmeti sunabilmek için aşağıdaki güvenilir altyapı sağlayıcılarıyla yalnızca gerekli ölçüde veri işlenir:</p>
+        <ul>
+          <li><strong>Supabase:</strong> Kimlik doğrulama, şifreli PostgreSQL veritabanı, Satır Düzeyinde Güvenlik (RLS) ve canlı senkronizasyon.</li>
+          <li><strong>Google Maps Platform &amp; OpenFreeMap / OSRM / Photon:</strong> Harita görüntüleme, rota eşleme ve adres arama hizmetleri.</li>
+          <li><strong>Firebase Cloud Messaging (Google):</strong> Anlık bildirim, üye zil sesi ve SOS uyarı teslimatı.</li>
+          <li><strong>Google AdMob:</strong> İsteğe bağlı ödüllü reklamların gösterimi. Reklam tanımlayıcısı ve ölçüm verileri Google’ın kendi gizlilik politikasına tabidir: <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+          <li><strong>Brevo SMTP:</strong> E-posta doğrulama kodu (OTP) ve hesap güvenliği e-postalarının gönderimi.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Veri Saklama Süresi ve Güvenlik</h2>
+        <ul>
+          <li>Tüm ağ iletişimi HTTPS/TLS ile şifrelenir; veritabanında <code>auth.uid()</code> tabanlı erişim kuralları (RLS) uygulanır.</li>
+          <li>Android cihaz yedekleme özelliği (<code>allowBackup=false</code>) güvenlik amacıyla kapalıdır.</li>
+          <li>Rota geçmişi en fazla <strong>24 saat</strong> boyunca tutulur (ayarlardan tamamen kapatılabilir).</li>
+          <li>SOS çevre sesi klipleri SOS iptal edildiğinde sunucudan otomatik olarak temizlenir.</li>
+          <li>Hesap silindiğinde aktif veritabanı kayıtları anında kaldırılır; şifreli sistem yedekleri en fazla <strong>30 gün</strong> içinde silinir.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Kullanıcı Hakları (KVKK / GDPR) ve Hesap Silme</h2>
+        <p>
+          Konum paylaşımını tek dokunuşla kapatma, verilerinizi indirme, düzeltme, işlenmesine itiraz etme ve hesabınızı
+          kalıcı olarak silme hakkına sahipsiniz. Uygulama içinden <strong>Profil → Hesap → Verilerimi indir</strong> veya
+          <strong>Profil → Gizlilik ve Güvenlik → Hesabı kalıcı olarak sil</strong> yolunu kullanabilirsiniz.
+        </p>
+        <p>
+          Uygulamaya erişiminiz yoksa <a class="inline" href="../account-deletion/">Hesap ve Veri Silme</a> sayfamızdaki
+          yöntemle talep gönderebilirsiniz.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Çocukların Gizliliği</h2>
+        <p>
+          Flamingo 13 yaş altındaki çocuklara yönelik değildir ve bilerek 13 yaş altındaki kişilerden kişisel veri
+          toplamaz. Bir ebeveyn veya vasi olarak bir çocuğun veri paylaştığını fark ederseniz lütfen bizimle iletişime geçin.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Politika Güncellemeleri ve İletişim</h2>
+        <p>
+          Bu politika uygulama özelliklerine göre güncellenebilir; güncel sürüm her zaman bu sayfada yayınlanır.
+          Sorularınız için: <strong>flamingomap.app@gmail.com</strong>
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="content-en" class="hidden">
+      <section class="card">
+        <span class="badge">Privacy Policy · Last updated: December 31, 2026</span>
+        <h1>Flamingo Privacy Policy</h1>
+        <p>
+          This Privacy Policy explains how the <strong>Flamingo</strong> mobile application
+          (<strong>com.flamingomap.app</strong>) collects, uses,
+          stores, and protects personal data.
+        </p>
+        <div class="meta-grid">
+          <div>
+            <div class="meta-label">App</div>
+            <div class="meta-value">Flamingo (com.flamingomap.app)</div>
+          </div>
+          <div>
+            <div class="meta-label">Data Controller</div>
+            <div class="meta-value">Flamingo</div>
+          </div>
+          <div>
+            <div class="meta-label">Contact</div>
+            <div class="meta-value">flamingomap.app@gmail.com</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>1. Data We Collect and Permissions Used</h2>
+        <ul>
+          <li><strong>Account &amp; Profile Data:</strong> Authentication records created via Google Sign-In or email one-time code (OTP), email address, display name, username, optional avatar/group photo, and app preferences.</li>
+          <li><strong>Location Data (Precise, Approximate &amp; Background):</strong> Processed for live group map sharing, saved place (Home/Work/School) arrival/departure alerts, driving state, low-battery alerts, and SOS signals. Users may pause sharing via <em>Ghost Mode</em> or choose <em>~500m approximate area</em>.</li>
+          <li><strong>Microphone / SOS Ambient Audio (<code>RECORD_AUDIO</code>):</strong> Short rolling audio clips are recorded <em>only</em> while a user activates an SOS alert (5-second hold) and shared exclusively with selected emergency recipients. Clips are automatically deleted from our servers when SOS is cancelled.</li>
+          <li><strong>Notifications &amp; Device Token (<code>POST_NOTIFICATIONS</code>):</strong> Firebase Cloud Messaging (FCM) tokens are stored to deliver SOS alerts, acknowledgments, member ring alerts, place events, driving alerts, low-battery warnings, group invites, and Pano updates.</li>
+          <li><strong>Physical Activity &amp; Driving Safety (<code>ACTIVITY_RECOGNITION</code>):</strong> Used for daily step count, walking/driving detection, harsh braking, and speed alerts.</li>
+          <li><strong>Camera &amp; Gallery (<code>CAMERA</code>):</strong> Used solely when the user chooses to take or upload a profile/group photo or add images to Pano.</li>
+          <li><strong>Contacts (<code>READ_CONTACTS</code>):</strong> Phone numbers are hashed <strong>locally on device using SHA-256</strong> to find known contacts; raw phone numbers are never uploaded or stored on our servers.</li>
+          <li><strong>Pano Content:</strong> Notes, drawings, and items created on shared group boards are visible only to members of that group.</li>
+          <li><strong>Device &amp; Technical Info:</strong> Battery level, charging state, platform (Android/iOS), and essential diagnostic/security logs.</li>
+        </ul>
+        <div class="highlight">
+          <strong>Background Location Disclosure (<code>ACCESS_BACKGROUND_LOCATION</code> &amp; <code>FOREGROUND_SERVICE_LOCATION</code>):</strong>
+          Flamingo collects location data to enable live map sharing, 24-hour route history, place arrival/departure alerts, and SOS alerts with approved groups <strong>even when the app is closed or not in use</strong>. You can revoke this permission anytime in system settings or via <em>Profile → Permissions</em>.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. How We Use Data</h2>
+        <ul>
+          <li>Provide mutual-consent live location sharing and status updates within approved groups.</li>
+          <li>Deliver SOS alerts, ambient emergency audio, and member ring notifications to chosen contacts.</li>
+          <li>Trigger place arrival/departure, driving, and low-battery notifications.</li>
+          <li>Maintain authentication, account security, and prevent abuse.</li>
+          <li>Offer optional rewarded ads (Google AdMob) to help keep the app free.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Third-Party Service Providers</h2>
+        <p>We do not sell your personal data. We use the following providers only as needed to operate Flamingo:</p>
+        <ul>
+          <li><strong>Supabase:</strong> Authentication, PostgreSQL database with Row-Level Security (RLS), and realtime sync.</li>
+          <li><strong>Google Maps Platform &amp; OpenFreeMap / OSRM / Photon:</strong> Map rendering, route matching, and reverse geocoding.</li>
+          <li><strong>Firebase Cloud Messaging (Google):</strong> Push notifications, member ring, and SOS delivery.</li>
+          <li><strong>Google AdMob:</strong> Optional rewarded advertisements, governed by <a class="inline" href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</li>
+          <li><strong>Brevo SMTP:</strong> Transactional email OTP codes and security notices.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Retention and Security</h2>
+        <ul>
+          <li>All traffic is encrypted over HTTPS/TLS with PostgreSQL RLS enforced per authenticated user (<code>auth.uid()</code>).</li>
+          <li>Android cloud auto-backup is disabled (<code>allowBackup=false</code>).</li>
+          <li>Route history is kept for a maximum of <strong>24 hours</strong> (and can be disabled in settings).</li>
+          <li>SOS ambient audio clips are purged automatically when an SOS alert is cancelled.</li>
+          <li>Deleted accounts are removed from active databases immediately; encrypted backups expire within <strong>30 days</strong>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Your Rights (GDPR / KVKK) and Account Deletion</h2>
+        <p>
+          You may pause location sharing, export your data (<strong>Profile → Account → Export data</strong>), correct
+          your details, object to processing, or permanently delete your account inside the app
+          (<strong>Profile → Privacy &amp; Security → Delete account</strong>) or via our
+          <a class="inline" href="../account-deletion/">Account &amp; Data Deletion</a> page.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Children’s Privacy</h2>
+        <p>
+          Flamingo is not directed to children under 13 and does not knowingly collect personal data from children under 13.
+          If you believe a child has provided personal data, please contact us for immediate removal.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>7. Changes and Contact</h2>
+        <p>
+          We may update this policy as features evolve. The latest version is always published here.
+          Questions: <strong>flamingomap.app@gmail.com</strong>
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">Flamingo · com.flamingomap.app · flamingomap.app@gmail.com</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var tr = document.getElementById('content-tr');
+      var en = document.getElementById('content-en');
+      var btnTr = document.getElementById('btn-tr');
+      var btnEn = document.getElementById('btn-en');
+      if (lang === 'en') {
+        tr.classList.add('hidden'); en.classList.remove('hidden');
+        btnTr.classList.remove('active'); btnEn.classList.add('active');
+        document.documentElement.lang = 'en';
+      } else {
+        en.classList.add('hidden'); tr.classList.remove('hidden');
+        btnEn.classList.remove('active'); btnTr.classList.add('active');
+        document.documentElement.lang = 'tr';
+      }
+    }
+  </script>
+</body>
+</html>
