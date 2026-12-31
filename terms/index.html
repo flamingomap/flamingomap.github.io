@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flamingo — Hüküm ve Koşullar / Terms of Use</title>
+  <meta name="description" content="Flamingo mobil uygulaması Hüküm ve Koşullar." />
+  <style>
+    :root {
+      --bg: #F6F8FC;
+      --surface: #FFFFFF;
+      --surface-soft: #F1F5FB;
+      --ink: #0F172A;
+      --muted: #475569;
+      --subtle: #64748B;
+      --blue: #1C54FF;
+      --blue-soft: #EFF6FF;
+      --blue-border: #DBEAFE;
+      --red: #DC2626;
+      --red-soft: #FEF2F2;
+      --red-border: #FECACA;
+      --border: #E2E8F0;
+      --radius-xl: 26px;
+      --radius-lg: 18px;
+      --radius-pill: 999px;
+      --shadow: 0 14px 36px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(28, 84, 255, 0.11), transparent 70%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 56px;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; padding: 0 4px; gap: 12px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+    .brand-dot {
+      width: 34px; height: 34px; border-radius: 11px;
+      background: linear-gradient(135deg, #1C54FF 0%, #3B82F6 100%);
+      display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 17px;
+      box-shadow: 0 6px 16px rgba(28, 84, 255, 0.28);
+    }
+    .nav-links { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; font-size: 13px; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover, .nav-links a.active { color: var(--blue); }
+    .lang-toggle { display: inline-flex; background: #E9EEF7; padding: 3px; border-radius: var(--radius-pill); gap: 2px; }
+    .lang-btn { border: none; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 700; padding: 6px 12px; border-radius: var(--radius-pill); cursor: pointer; }
+    .lang-btn.active { background: var(--surface); color: var(--blue); box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-flex; align-items: center;
+      padding: 5px 11px; border-radius: var(--radius-pill);
+      background: var(--blue-soft); border: 1px solid var(--blue-border);
+      color: var(--blue); font-size: 12px; font-weight: 700; margin-bottom: 14px;
+    }
+    h1 { font-size: 26px; letter-spacing: -0.03em; line-height: 1.25; margin-bottom: 10px; }
+    h2 { font-size: 17px; letter-spacing: -0.015em; margin-bottom: 10px; }
+    p, li { color: var(--muted); font-size: 14.5px; }
+    p + p { margin-top: 10px; }
+    ul { padding-left: 18px; display: grid; gap: 7px; }
+    .warn {
+      margin-top: 12px; padding: 13px 15px; border-radius: 14px;
+      background: var(--red-soft); border: 1px solid var(--red-border);
+      font-size: 13.5px; color: #7F1D1D;
+    }
+    a.inline { color: var(--blue); text-decoration: none; font-weight: 600; }
+    .footer { text-align: center; color: var(--subtle); font-size: 12.5px; margin-top: 22px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="../">
+        <span class="brand-dot">F</span>
+        <span>Flamingo</span>
+      </a>
+      <nav class="nav-links" aria-label="Links">
+        <a href="../privacy-policy/">Gizlilik</a>
+        <a class="active" href="../terms/">Koşullar</a>
+        <a href="../account-deletion/">Hesap Silme</a>
+      </nav>
+      <div class="lang-toggle" role="tablist" aria-label="Language">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <!-- TURKISH -->
+    <main id="content-tr">
+      <section class="card">
+        <span class="badge">Hüküm ve Koşullar · Son güncelleme: 31 Aralık 2026</span>
+        <h1>Flamingo Hüküm ve Koşullar</h1>
+        <p>
+          Flamingo mobil uygulamasını (<strong>com.flamingomap.app</strong>) kullanarak aşağıdaki kullanım koşullarını
+          kabul etmiş olursunuz. Lütfen kullanmadan önce dikkatlice okuyun.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>1. Hizmetin Amacı ve Karşılıklı Rıza</h2>
+        <p>
+          Flamingo, aile bireyleri ve yakın arkadaşların <strong>karşılıklı bilgi ve açık rızayla</strong> canlı konum,
+          yer işareti bildirimleri, Pano notları ve güvenlik uyarıları paylaşabilmesi için geliştirilmiştir.
+        </p>
+        <div class="warn">
+          <strong>Rızasız Takip ve Gözetleme Yasağı:</strong> Flamingo’yu herhangi bir kişinin bilgisi veya açık izni
+          olmadan gizlice takip, gözetleme, taciz veya yasa dışı amaçlarla kullanmak kesinlikle yasaktır. İhlal tespit
+          edildiğinde ilgili hesap derhal sonlandırılır.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Acil Durum (SOS) Sorumluluk Sınırı</h2>
+        <p>
+          SOS özelliği ve isteğe bağlı çevre sesi paylaşımı yalnızca seçtiğiniz grup üyelerine veya kişilere internet
+          üzerinden bildirim gönderir.
+        </p>
+        <div class="warn">
+          <strong>Önemli:</strong> Flamingo <strong>112 veya resmi acil yardım servislerini aramaz</strong> ve bu
+          hizmetlerin yerine geçmez. Bildirim teslimi internet bağlantısına, GPS sinyaline, cihaz pil durumuna ve
+          işletim sistemi izinlerine bağlıdır. Hayati tehlike durumunda doğrudan <strong>112</strong>’yi arayın.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. Sürüş Güvenliği ve Kullanıcı İçerikleri (Pano)</h2>
+        <ul>
+          <li>Sürüş sırasında telefonu kullanmamak ve trafik kurallarına uymak tamamen kullanıcının sorumluluğundadır.</li>
+          <li>Sürüş hızı, sert fren ve konum verileri tahmini sensör/GPS verilerine dayanır; resmi ölçüm cihazı değildir.</li>
+          <li>Pano üzerinde paylaşılan not, çizim ve görsellerden içerik sahibi sorumludur. Yasa dışı, hakaret içeren veya zararlı içerikler yasaktır.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Hesap Güvenliği ve Hesap Silme</h2>
+        <p>
+          Hesabınızın güvenliğinden ve grup davet kodlarınızı yalnızca güvendiğiniz kişilerle paylaşmaktan siz
+          sorumlusunuz. Hesabınızı dilediğiniz an uygulama içinden veya
+          <a class="inline" href="../account-deletion/">Hesap ve Veri Silme</a> sayfasından kalıcı olarak silebilirsiniz.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Reklamlar, Fikri Mülkiyet ve Sorumluluk</h2>
+        <ul>
+          <li>Flamingo ücretsiz olarak sunulur ve isteğe bağlı ödüllü reklamlar (Google AdMob) içerebilir.</li>
+          <li>Uygulamanın tasarımı, logosu ve yazılım bileşenleri <strong>Flamingo</strong>’ya aittir; izinsiz kopyalanamaz.</li>
+          <li>Yürürlükteki mevzuatın izin verdiği ölçüde, hizmet kesintileri veya üçüncü taraf altyapı (GPS, operatör, harita sağlayıcı) kaynaklı aksaklıklardan geliştirici sorumlu tutulamaz.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Değişiklikler ve İletişim</h2>
+        <p>
+          Bu koşullar yeni özellikler eklendikçe güncellenebilir. Detaylı veri işleme bilgileri için
+          <a class="inline" href="../privacy-policy/">Gizlilik Politikası</a> sayfamızı inceleyebilirsiniz.
+          İletişim: <strong>flamingomap.app@gmail.com</strong>
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="content-en" class="hidden">
+      <section class="card">
+        <span class="badge">Terms of Use · Last updated: December 31, 2026</span>
+        <h1>Flamingo Terms of Use</h1>
+        <p>
+          By using the Flamingo mobile app (<strong>com.flamingomap.app</strong>), you agree to these Terms of Use.
+          Please read them carefully before using the service.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>1. Purpose and Mutual Consent</h2>
+        <p>
+          Flamingo is designed for families and close friends to share live location, place alerts, shared Pano notes,
+          and safety notifications with <strong>mutual knowledge and explicit consent</strong>.
+        </p>
+        <div class="warn">
+          <strong>Zero Tolerance for Stalking / Spyware:</strong> Using Flamingo to covertly track, monitor, stalk,
+          or harass anyone without their knowledge and consent is strictly prohibited. Violating accounts may be
+          terminated immediately.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Emergency (SOS) Disclaimer</h2>
+        <p>
+          The SOS alert and optional ambient audio sharing notify only your selected group members or contacts over
+          the internet.
+        </p>
+        <div class="warn">
+          <strong>Important:</strong> Flamingo <strong>does not call 112 / 911 or official emergency services</strong>
+          and is not a replacement for them. Alert delivery depends on internet connectivity, GPS signal, device battery,
+          and OS permissions. Always call local emergency services directly in a life-threatening emergency.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. Driving Safety and User Content (Pano)</h2>
+        <ul>
+          <li>Do not interact with your phone while driving; obey all local traffic laws at all times.</li>
+          <li>Speed, harsh braking, and location metrics rely on phone GPS/sensors and are estimates only.</li>
+          <li>You are responsible for notes, drawings, and media you post on shared group Pano boards. Illegal or abusive content is prohibited.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Account Security and Deletion</h2>
+        <p>
+          You are responsible for keeping your account secure and sharing group invite codes only with trusted people.
+          You may permanently delete your account at any time inside the app or via the
+          <a class="inline" href="../account-deletion/">Account &amp; Data Deletion</a> page.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Ads, Intellectual Property, and Liability</h2>
+        <ul>
+          <li>Flamingo is provided free of charge and may offer optional rewarded ads via Google AdMob.</li>
+          <li>The Flamingo brand, design, and software are owned by <strong>Flamingo</strong>.</li>
+          <li>To the fullest extent permitted by law, the developer is not liable for outages caused by GPS, cellular networks, or third-party infrastructure providers.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Changes and Contact</h2>
+        <p>
+          We may update these terms as new features launch. For data handling details, see our
+          <a class="inline" href="../privacy-policy/">Privacy Policy</a>.
+          Contact: <strong>flamingomap.app@gmail.com</strong>
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">Flamingo · com.flamingomap.app · flamingomap.app@gmail.com</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var tr = document.getElementById('content-tr');
+      var en = document.getElementById('content-en');
+      var btnTr = document.getElementById('btn-tr');
+      var btnEn = document.getElementById('btn-en');
+      if (lang === 'en') {
+        tr.classList.add('hidden'); en.classList.remove('hidden');
+        btnTr.classList.remove('active'); btnEn.classList.add('active');
+        document.documentElement.lang = 'en';
+      } else {
+        en.classList.add('hidden'); tr.classList.remove('hidden');
+        btnEn.classList.remove('active'); btnTr.classList.add('active');
+        document.documentElement.lang = 'tr';
+      }
+    }
+  </script>
+</body>
+</html>
