@@ -113,7 +113,7 @@
           <li><strong>Hesap ve profil:</strong> Google veya e-posta doğrulama koduyla giriş, ad, kullanıcı adı, isteğe bağlı profil/grup fotoğrafı ve tercihler.</li>
           <li><strong>Konum ve arka plan konumu:</strong> Onayladığın gruplarla canlı harita paylaşımı, varış-ayrılış uyarıları, isteğe bağlı yer doğrulaması için yakın Wi-Fi ağ adları (SSID) ve acil durum (SOS) için işlenir; dilediğin an uygulama içinden durdurulabilir.</li>
           <li><strong>Hareket ve sürüş verileri:</strong> Grup üyeleriyle paylaşılabilen adım sayısı, hareket durumu, hız, sert fren, olası darbe/kaza ve sürüş sırasında telefon kullanımı göstergeleri.</li>
-          <li><strong>Mikrofon (yalnızca aktif SOS):</strong> Yalnızca sen SOS başlattığında, seçili kişilerin çevreyi duyabilmesi için yalnızca en güncel kısa ses klipleri geçici olarak tutulur; SOS kapatıldığında veya hesap silindiğinde sunucudan kaldırılır.</li>
+          <li><strong>Mikrofon (yalnızca aktif SOS):</strong> Yalnızca sen SOS başlattığında, seçili kişilerin çevreyi duyabilmesi için yalnızca en güncel kısa ses klipleri geçici olarak tutulur; SOS kapatıldığında, hesap silindiğinde veya en geç 24 saat içinde otomatik olarak sunucudan kaldırılır.</li>
           <li><strong>Kamera ve fotoğraf:</strong> Yalnızca sen seçtiğinde profil/grup fotoğrafı veya Pano görseli yüklemek için kullanılır.</li>
           <li><strong>Rehber (SHA-256 hash):</strong> Tanıdıklarını bulmak için telefon numaraları cihazda SHA-256 özetine dönüştürülür; ham numaralar sunucuya gönderilmez.</li>
           <li><strong>Grup/Pano ve cihaz bilgileri:</strong> Grup içi Pano içerikleri, bildirim belirteci, pil/şarj durumu ve isteğe bağlı destek etkileşim kayıtları.</li>
@@ -167,7 +167,7 @@
           <li>Uygulama Kilidi yalnızca cihazın kendi sistem doğrulamasını kullanır; biyometrik verilerine (parmak izi, yüz) Flamingo erişmez ve saklamaz.</li>
           <li><strong>Aktif hesap verileri:</strong> Hesap, profil, grup, yer işaretleri ve Pano verileri hesabın aktif olduğu sürece (sen silene kadar) saklanır.</li>
           <li><strong>Rota geçmişi:</strong> En fazla <strong>24 saat</strong> tutulur; ayarlardan kapatılabilir veya temizlenebilir.</li>
-          <li><strong>SOS çevre sesi:</strong> Yalnızca aktif SOS boyunca en güncel kısa klipler geçici olarak tutulur; SOS kapatıldığında veya hesap silindiğinde silinir.</li>
+          <li><strong>SOS çevre sesi:</strong> Yalnızca aktif SOS boyunca en güncel kısa klipler geçici olarak tutulur; SOS kapatıldığında, hesap silindiğinde veya en geç 24 saat içinde otomatik olarak silinir.</li>
           <li><strong>Yerel cihaz depolaması:</strong> Oturum, tercihler ve geçici önbellek cihazında yerel olarak tutulur; çıkış yaptığında veya uygulamayı kaldırdığında silinir.</li>
           <li><strong>Hesap silme:</strong> Aktif kayıtlar anında kaldırılır; şifreli yedekler en fazla <strong>30 gün</strong> içinde temizlenir.</li>
         </ul>
@@ -212,7 +212,7 @@
           <li><strong>Account &amp; profile:</strong> Google or email verification code sign-in, display name, username, optional profile/group photo, and preferences.</li>
           <li><strong>Location &amp; background location:</strong> Used for live group map sharing, arrival/departure alerts, nearby Wi-Fi network names (SSID) for optional place confirmation, and SOS alerts. Can be paused anytime inside the app.</li>
           <li><strong>Motion &amp; driving data:</strong> Step count, activity state, speed, harsh braking, possible impact/crash, and phone use while driving indicators that may be shared with group members.</li>
-          <li><strong>Microphone (active SOS only):</strong> Only while you start an SOS alert are the most recent short audio clips temporarily stored so selected recipients can hear your surroundings; they are removed from the server when SOS ends or your account is deleted.</li>
+          <li><strong>Microphone (active SOS only):</strong> Only while you start an SOS alert are the most recent short audio clips temporarily stored so selected recipients can hear your surroundings; they are removed from the server when SOS ends, when your account is deleted, or automatically within at most 24 hours.</li>
           <li><strong>Camera &amp; photos:</strong> Used only when you choose to upload a profile/group photo or Pano image.</li>
           <li><strong>Contacts (SHA-256 hash):</strong> Phone numbers are converted to on-device SHA-256 hashes to find known contacts; raw numbers are never sent to the server.</li>
           <li><strong>Group/Pano &amp; device info:</strong> Shared Pano content, push notification tokens, battery/charging state, and optional support interaction logs.</li>
@@ -264,7 +264,7 @@
           <li>App Lock uses only your device’s built-in authentication; Flamingo never accesses or stores biometric data (fingerprint or face).</li>
           <li><strong>Active account data:</strong> Account, profile, group, saved places, and Pano data are retained while your account remains active (until you delete them).</li>
           <li><strong>Route history:</strong> Kept for up to <strong>24 hours</strong> and can be disabled or cleared anytime in settings.</li>
-          <li><strong>SOS ambient audio:</strong> Only the most recent short clips are temporarily kept while SOS is active; they are deleted when SOS ends or your account is deleted.</li>
+          <li><strong>SOS ambient audio:</strong> Only the most recent short clips are temporarily kept while SOS is active; they are deleted when SOS ends, when your account is deleted, or automatically within at most 24 hours.</li>
           <li><strong>Local device storage:</strong> Session, preferences, and temporary cache are stored locally on your device and cleared when you sign out or uninstall the app.</li>
           <li><strong>Account deletion:</strong> Active records are removed immediately; encrypted backups expire within <strong>30 days</strong>.</li>
         </ul>
