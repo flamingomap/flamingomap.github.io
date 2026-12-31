@@ -153,6 +153,7 @@
         <h2>4. Güvenlik, Saklama Süresi ve Silme</h2>
         <ul>
           <li>Tüm veri iletişimi şifreli (HTTPS/TLS) olarak yapılır ve yalnızca yetkili kullanıcılar erişebilir.</li>
+          <li>Uygulama Kilidi yalnızca cihazın kendi sistem doğrulamasını kullanır; biyometrik verilerine (parmak izi, yüz) Flamingo erişmez ve saklamaz.</li>
           <li>Rota geçmişi en fazla <strong>24 saat</strong> tutulur; ayarlardan kapatılabilir veya temizlenebilir.</li>
           <li>SOS çevre sesi klipleri SOS iptal edildiğinde sunucudan otomatik silinir.</li>
           <li>Hesap silindiğinde aktif kayıtlar anında kaldırılır; şifreli yedekler en fazla <strong>30 gün</strong> içinde temizlenir.</li>
@@ -230,6 +231,7 @@
         <h2>4. Security, Retention &amp; Deletion</h2>
         <ul>
           <li>All traffic is encrypted (HTTPS/TLS) and restricted to authorized users.</li>
+          <li>App Lock uses only your device’s built-in authentication; Flamingo never accesses or stores biometric data (fingerprint or face).</li>
           <li>Route history is kept for up to <strong>24 hours</strong> and can be disabled or cleared anytime.</li>
           <li>SOS ambient audio clips are automatically deleted when SOS is cancelled.</li>
           <li>Deleting your account removes active records immediately; encrypted backups expire within <strong>30 days</strong>.</li>
