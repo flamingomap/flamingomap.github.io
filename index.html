@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flamingo — Hukuki Bilgiler ve Destek</title>
+  <meta name="description" content="Flamingo mobil uygulaması Gizlilik Politikası, Hüküm ve Koşullar ve Hesap Silme bilgileri." />
+  <style>
+    :root {
+      --bg: #F6F8FC;
+      --surface: #FFFFFF;
+      --ink: #0F172A;
+      --muted: #475569;
+      --subtle: #64748B;
+      --blue: #1C54FF;
+      --blue-soft: #EFF6FF;
+      --blue-border: #DBEAFE;
+      --border: #E2E8F0;
+      --radius-xl: 26px;
+      --radius-lg: 18px;
+      --radius-pill: 999px;
+      --shadow: 0 14px 36px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(28, 84, 255, 0.11), transparent 70%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 56px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      padding: 0 4px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+    .brand-dot {
+      width: 34px; height: 34px; border-radius: 11px;
+      background: linear-gradient(135deg, #1C54FF 0%, #3B82F6 100%);
+      display: grid; place-items: center; color: #fff; font-weight: 800; font-size: 17px;
+      box-shadow: 0 6px 16px rgba(28, 84, 255, 0.28);
+    }
+    .lang-toggle { display: inline-flex; background: #E9EEF7; padding: 3px; border-radius: var(--radius-pill); gap: 2px; }
+    .lang-btn { border: none; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 700; padding: 6px 12px; border-radius: var(--radius-pill); cursor: pointer; }
+    .lang-btn.active { background: var(--surface); color: var(--blue); box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+    .badge {
+      display: inline-flex; align-items: center;
+      padding: 5px 11px; border-radius: var(--radius-pill);
+      background: var(--blue-soft); border: 1px solid var(--blue-border);
+      color: var(--blue); font-size: 12px; font-weight: 700; margin-bottom: 14px;
+    }
+    h1 { font-size: 26px; letter-spacing: -0.03em; line-height: 1.25; margin-bottom: 10px; }
+    .lead { color: var(--muted); font-size: 15px; }
+    .links { display: grid; gap: 12px; margin-top: 8px; }
+    .link-card {
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      text-decoration: none;
+      color: var(--ink);
+      transition: transform 0.12s ease, border-color 0.12s ease;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.035);
+    }
+    .link-card:hover { border-color: var(--blue); transform: translateY(-1px); }
+    .link-title { font-weight: 700; font-size: 15.5px; margin-bottom: 2px; }
+    .link-sub { font-size: 13px; color: var(--subtle); }
+    .arrow { color: var(--blue); font-weight: 800; font-size: 18px; }
+    .footer { text-align: center; color: var(--subtle); font-size: 12.5px; margin-top: 24px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="./">
+        <span class="brand-dot">F</span>
+        <span>Flamingo</span>
+      </a>
+      <div class="lang-toggle" role="tablist" aria-label="Language">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <main id="content-tr">
+      <section class="card">
+        <span class="badge">Resmi Bilgi Merkezi</span>
+        <h1>Flamingo — Hukuki Belgeler ve Destek</h1>
+        <p class="lead">
+          Aile ve yakın arkadaşlar için karşılıklı rızaya dayalı canlı harita, varış uyarıları, Pano ve acil durum (SOS) uygulaması.
+          Paket adı: <strong>com.flamingomap.app</strong> · Geliştirici: <strong>Flamingo</strong>
+        </p>
+      </section>
+
+      <div class="links">
+        <a class="link-card" href="./privacy-policy/">
+          <div>
+            <div class="link-title">Gizlilik Politikası</div>
+            <div class="link-sub">Konum, arka plan konumu, SOS çevre sesi, AdMob ve veri güvenliği detayları</div>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+        <a class="link-card" href="./terms/">
+          <div>
+            <div class="link-title">Hüküm ve Koşullar</div>
+            <div class="link-sub">Rızalı kullanım, gözetleme yasağı ve SOS / 112 sorumluluk sınırı</div>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+        <a class="link-card" href="./account-deletion/">
+          <div>
+            <div class="link-title">Hesap ve Veri Silme</div>
+            <div class="link-sub">Uygulama içinden anında silme veya e-posta ile hesap silme talebi</div>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+        <a class="link-card" href="mailto:flamingomap.app@gmail.com">
+          <div>
+            <div class="link-title">Destek E-postası</div>
+            <div class="link-sub">flamingomap.app@gmail.com</div>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+      </div>
+    </main>
+
+    <main id="content-en" class="hidden">
+      <section class="card">
+        <span class="badge">Official Legal Center</span>
+        <h1>Flamingo — Legal Documents &amp; Support</h1>
+        <p class="lead">
+          Mutual-consent live map, arrival alerts, shared Pano board, and SOS app for families and close friends.
+          Package: <strong>com.flamingomap.app</strong> · Developer: <strong>Flamingo</strong>
+        </p>
+      </section>
+
+      <div class="links">
+        <a class="link-card" href="./privacy-policy/">
+          <div>
+            <div class="link-title">Privacy Policy</div>
+            <div class="link-sub">Location, background location, SOS ambient audio, AdMob, and security details</div>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+        <a class="link-card" href="./terms/">
+          <div>
+            <div class="link-title">Terms of Use</div>
+            <div class="link-sub">Mutual consent rules, anti-stalking policy, and SOS / 112 disclaimer</div>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+        <a class="link-card" href="./account-deletion/">
+          <div>
+            <div class="link-title">Account &amp; Data Deletion</div>
+            <div class="link-sub">Instant in-app deletion or email-based account deletion request</div>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+        <a class="link-card" href="mailto:flamingomap.app@gmail.com">
+          <div>
+            <div class="link-title">Support Email</div>
+            <div class="link-sub">flamingomap.app@gmail.com</div>
+          </div>
+          <span class="arrow">›</span>
+        </a>
+      </div>
+    </main>
+
+    <footer class="footer">Flamingo · com.flamingomap.app · flamingomap.app@gmail.com</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var tr = document.getElementById('content-tr');
+      var en = document.getElementById('content-en');
+      var btnTr = document.getElementById('btn-tr');
+      var btnEn = document.getElementById('btn-en');
+      if (lang === 'en') {
+        tr.classList.add('hidden'); en.classList.remove('hidden');
+        btnTr.classList.remove('active'); btnEn.classList.add('active');
+        document.documentElement.lang = 'en';
+      } else {
+        en.classList.add('hidden'); tr.classList.remove('hidden');
+        btnEn.classList.remove('active'); btnTr.classList.add('active');
+        document.documentElement.lang = 'tr';
+      }
+    }
+  </script>
+</body>
+</html>
