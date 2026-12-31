@@ -65,7 +65,9 @@
     h1 { font-size: 25px; letter-spacing: -0.03em; line-height: 1.25; margin-bottom: 8px; }
     h2 { font-size: 16.5px; letter-spacing: -0.015em; margin-bottom: 10px; }
     p, li { color: var(--muted); font-size: 14.5px; }
+    p + p { margin-top: 9px; }
     ul { padding-left: 18px; display: grid; gap: 6px; }
+    ul + p { margin-top: 10px; }
     .meta-line { font-size: 13px; color: var(--subtle); font-weight: 600; margin-top: 10px; }
     .warn {
       margin-top: 12px; padding: 13px 15px; border-radius: 14px;
@@ -101,7 +103,7 @@
         <span class="badge">Hüküm ve Koşullar · 31 Aralık 2026</span>
         <h1>Flamingo Hüküm ve Koşullar</h1>
         <p>Flamingo uygulamasını kullanarak aşağıdaki koşulları kabul etmiş olursun.</p>
-        <div class="meta-line">Flamingo (com.flamingomap.app) · flamingomap.app@gmail.com</div>
+        <div class="meta-line">Flamingo · com.flamingomap.app</div>
       </section>
 
       <section class="card">
@@ -111,16 +113,22 @@
           Uygulama, aile ve arkadaşların <strong>karşılıklı bilgi ve açık rızayla</strong> canlı konum paylaşması içindir.
         </p>
         <div class="warn">
-          Başkalarının bilgisi veya izni olmadan gizli takip, gözetleme veya rahatsız etme amacıyla kullanmak
-          kesinlikle yasaktır; ihlal eden hesaplar kapatılır.
+          Başkalarının bilgisi veya izni olmadan gizli takip, gözetleme, rahatsız etme veya rıza dışı gizli ses kaydı /
+          ortam dinleme amacıyla kullanım kesinlikle yasaktır; ihlal eden hesaplar kapatılır.
         </div>
       </section>
 
       <section class="card">
-        <h2>2. Acil Durum (SOS) Sorumluluk Sınırı ve Hukuka Uygunluk</h2>
+        <h2>2. Acil Durum (SOS), Ortam Sesi ve Sürüş Verileri Sorumluluk Sınırı</h2>
         <p>
-          SOS ve isteğe bağlı çevre sesi yalnızca gerçek güvenlik/acil durumlarda, yürürlükteki hukuka uygun olarak
-          kullanılmalı ve seçili kişilere internet üzerinden bildirim göndermekle sınırlıdır.
+          SOS ve isteğe bağlı ortam sesi yalnızca gerçek güvenlik/acil durumlarda kullanılmalıdır. SOS ses özelliğinin
+          üçüncü kişilerin özel konuşmalarının gizli dinlenmesi amacıyla kullanılması yasaktır; yerel ses kaydı ve
+          gizlilik mevzuatına uyum yalnızca kullanıcının sorumluluğundadır.
+        </p>
+        <p>
+          Hız, sert fren, sürüş sırasında telefon kullanımı ve olası darbe/kaza göstergeleri yalnızca yaklaşık sensör
+          tahminlerine dayalı bilgilendirme amaçlıdır; otomatik acil müdahale, sigorta işlemi, trafik tespiti veya hukuki
+          delil niteliği taşımaz.
         </p>
         <div class="warn">
           Flamingo <strong>112 veya resmi acil servisleri aramaz</strong> ve bunların yerine geçmez. Bildirim teslimi
@@ -128,31 +136,58 @@
         </div>
       </section>
 
-      <section class="card">
-        <h2>3. Kabul Edilebilir Kullanım ve Hesap Güvenliği</h2>
+      <section class="card" id="child-safety">
+        <h2>3. Kabul Edilebilir Kullanım, Çocuk Güvenliği (CSAE) ve Bildirim</h2>
         <ul>
-          <li>Sürüş sırasında telefonu kullanmamak ve trafik kurallarına uymak kullanıcının sorumluluğundadır.</li>
-          <li>Pano’da paylaşılan içeriklerden içerik sahibi sorumludur; yasa dışı veya zararlı içerik yasaktır.</li>
-          <li>Hesabını ve grup davet kodlarını yalnızca güvendiğin kişilerle paylaş.</li>
+          <li>Sürüş sırasında telefonu kullanmamak ve trafik kurallarına uymak kullanıcının sorumluluğundadır; grup davet kodlarını yalnızca güvendiğin kişilerle paylaş.</li>
+          <li>Pano’da ve profil/grup içeriklerinde yasa dışı, taciz edici, zararlı, hak ihlali oluşturan içerikler ve <strong>her türlü çocuk cinsel istismarı veya sömürüsü (CSAE/CSAM)</strong> kesinlikle yasaktır (sıfır tolerans).</li>
+          <li>Flamingo ihlal eden içerikleri kaldırabilir, hesapları askıya alabilir veya kapatabilir ve CSAE ihlallerini yasal yükümlülükler kapsamında yetkili makamlara bildirir.</li>
+          <li>İstenmeyen üyeleri uygulama içinden engelleyebilir; kötüye kullanım, yasa dışı içerik veya çocuk güvenliği bildirimlerini dilediğin an <strong>flamingomap.app@gmail.com</strong> adresine iletebilirsin.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>4. Üçüncü Taraf Hizmetler ve Reklamlar</h2>
+        <h2>4. Fikri Mülkiyet, Kullanıcı İçeriği ve Üçüncü Taraf Hizmetler</h2>
         <p>
-          Flamingo ücretsizdir ve isteğe bağlı ödüllü reklamlar (Google AdMob) içerebilir. Harita özellikleri ayrıca
-          <a class="inline" href="https://maps.google.com/help/terms_maps" target="_blank" rel="noopener">Google Haritalar Ek Hizmet Şartları</a>’na tabidir.
+          Flamingo’nun markası, arayüzü ve yazılımı Flamingo’ya aittir; izinsiz kopyalanamaz veya tersine mühendislik
+          yapılamaz. Pano ve profile yüklediğin içeriklerin sahipliği sende kalır; Flamingo’ya bu içerikleri yalnızca
+          seçtiğin gruplara barındırmak ve göstermek amacıyla, silinene kadar geçerli sınırlı ve münhasır olmayan bir
+          lisans vermiş olursun.
+        </p>
+        <p>
+          Flamingo ücretsizdir ve isteğe bağlı ödüllü reklamlar (Google AdMob) içerebilir; gönüllü reklam izlemek herhangi
+          bir maddi hak, ödeme veya sanal para alacağı doğurmaz. Harita ve adres özellikleri ayrıca
+          <a class="inline" href="https://maps.google.com/help/terms_maps" target="_blank" rel="noopener">Google Haritalar Ek Hizmet Şartları</a>’na
+          tabidir ve <strong>© OpenStreetMap katkıda bulunanları</strong> verilerini içerebilir.
         </p>
       </section>
 
       <section class="card">
-        <h2>5. Sorumluluk, Hesap Silme ve İletişim</h2>
+        <h2>5. Garanti Reddi, Sorumluluk Sınırı ve Hizmet Değişiklikleri</h2>
         <p>
-          Yasal sınırlar içinde ağ, GPS veya üçüncü taraf kesintilerinden sorumluluk kabul edilmez. Koşulların ihlali
-          halinde hesap askıya alınabilir veya kapatılabilir. Hesabını istediğin an
-          <a class="inline" href="../account-deletion/">Hesap ve Veri Silme</a> sayfasından veya uygulama içinden silebilirsin.
-          Veri işleme detayları için: <a class="inline" href="../privacy-policy/">Gizlilik Politikası</a> ·
-          <strong>flamingomap.app@gmail.com</strong>. Güncellenen koşullar bu sayfada yayınlanır; uygulamayı kullanmaya devam etmen güncel koşulları kabul ettiğin anlamına gelir.
+          Hizmet <strong>“olduğu gibi” (“as is”) ve “mevcut olduğu ölçüde” (“as available”)</strong> sunulur.
+          Flamingo kesintisiz erişim, kesin GPS/sensör doğruluğu veya hatasız bildirim teslimi garantisi vermez.
+          Yürürlükteki hukukun izin verdiği azami ölçüde; ağ, GPS, cihaz veya üçüncü taraf kesintilerinden ya da dolaylı
+          zararlardan sorumluluk kabul edilmez.
+        </p>
+        <p>
+          Flamingo özellikleri güncelleyebilir, değiştirebilir veya sonlandırabilir; bu koşulları ihlal eden hesapları
+          askıya alabilir veya kapatabilir.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Uygulanacak Hukuk, Bölünebilirlik, Hesap Silme ve İletişim</h2>
+        <p>
+          Bu koşullar, bulunduğun ülkedeki emredici tüketici haklarına halel gelmeksizin <strong>Türkiye Cumhuriyeti kanunları</strong>na
+          tabidir. Herhangi bir hükmün geçersiz veya uygulanamaz sayılması halinde kalan hükümler yürürlükte kalır.
+        </p>
+        <p>
+          Hesabını istediğin an <a class="inline" href="../account-deletion/">Hesap ve Veri Silme</a> sayfasından veya
+          uygulama içinden silebilirsin. Veri işleme detayları için:
+          <a class="inline" href="../privacy-policy/">Gizlilik Politikası</a> · <strong>flamingomap.app@gmail.com</strong>.
+          Güncellenen koşullar bu sayfada yayınlanır; uygulamayı kullanmaya devam etmen güncel koşulları kabul ettiğin
+          anlamına gelir.
         </p>
       </section>
     </main>
@@ -163,7 +198,7 @@
         <span class="badge">Terms of Use · December 31, 2026</span>
         <h1>Flamingo Terms of Use</h1>
         <p>By using Flamingo, you agree to the terms below.</p>
-        <div class="meta-line">Flamingo (com.flamingomap.app) · flamingomap.app@gmail.com</div>
+        <div class="meta-line">Flamingo · com.flamingomap.app</div>
       </section>
 
       <section class="card">
@@ -173,16 +208,22 @@
           The app is built for families and friends to share location with <strong>mutual knowledge and explicit consent</strong>.
         </p>
         <div class="warn">
-          Using Flamingo to secretly track, monitor, or harass anyone without their consent is strictly prohibited
-          and results in account termination.
+          Using Flamingo to secretly track, monitor, harass, or covertly record audio / eavesdrop on anyone without
+          their consent is strictly prohibited and results in account termination.
         </div>
       </section>
 
       <section class="card">
-        <h2>2. Emergency (SOS) Disclaimer &amp; Lawful Use</h2>
+        <h2>2. Emergency (SOS), Ambient Audio &amp; Driving Data Disclaimer</h2>
         <p>
-          SOS and optional ambient audio must be used only in genuine safety situations in compliance with applicable law,
-          and notify selected recipients over the internet only.
+          SOS and optional ambient audio must be used only in genuine safety situations. Using SOS audio to secretly
+          record third-party private conversations is prohibited, and complying with applicable audio-recording and
+          privacy laws is solely the user’s responsibility.
+        </p>
+        <p>
+          Speed, harsh braking, phone use while driving, and possible impact/crash indicators are approximate sensor
+          estimates for informational purposes only — they are not automatic emergency dispatch and are not certified for
+          insurance, traffic enforcement, or legal evidence.
         </p>
         <div class="warn">
           Flamingo <strong>does not call 112 / 911 or official emergency services</strong> and does not replace them.
@@ -190,31 +231,55 @@
         </div>
       </section>
 
-      <section class="card">
-        <h2>3. Acceptable Use &amp; Account Security</h2>
+      <section class="card" id="child-safety-en">
+        <h2>3. Acceptable Use, Child Safety (CSAE) &amp; Reporting</h2>
         <ul>
-          <li>Do not use your phone while driving; follow all traffic laws.</li>
-          <li>You are responsible for content you post on Pano; illegal or harmful content is prohibited.</li>
-          <li>Share invite codes only with trusted people.</li>
+          <li>Do not use your phone while driving; follow all traffic laws and share invite codes only with trusted people.</li>
+          <li>Illegal, harassing, harmful, or rights-infringing content on Pano, profiles, or groups, and <strong>any child sexual abuse or exploitation (CSAE/CSAM)</strong>, are strictly prohibited (zero tolerance).</li>
+          <li>Flamingo may remove violating content, suspend or terminate accounts, and report CSAE violations to competent authorities as required by law.</li>
+          <li>You can block unwanted members inside the app and report abuse, illegal content, or child safety concerns anytime at <strong>flamingomap.app@gmail.com</strong>.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>4. Third-Party Services &amp; Ads</h2>
+        <h2>4. Intellectual Property, User Content &amp; Third-Party Services</h2>
         <p>
-          Flamingo is free and may show optional rewarded ads (Google AdMob). Map features are also subject to
-          <a class="inline" href="https://maps.google.com/help/terms_maps" target="_blank" rel="noopener">Google Maps/Earth Additional Terms</a>.
+          Flamingo’s brand, interface, and software belong to Flamingo and may not be copied or reverse-engineered.
+          You retain ownership of content you upload to Pano or your profile, granting Flamingo a limited, non-exclusive
+          license solely to host and display it to your selected groups until deleted.
+        </p>
+        <p>
+          Flamingo is free and may show optional rewarded ads (Google AdMob); watching voluntary ads creates no monetary
+          right, payment, or virtual currency entitlement. Map and address features are also subject to
+          <a class="inline" href="https://maps.google.com/help/terms_maps" target="_blank" rel="noopener">Google Maps/Earth Additional Terms</a>
+          and may include <strong>© OpenStreetMap contributors</strong> data.
         </p>
       </section>
 
       <section class="card">
-        <h2>5. Liability, Account Deletion &amp; Contact</h2>
+        <h2>5. Warranty Disclaimer, Liability &amp; Service Changes</h2>
         <p>
-          To the extent permitted by law, Flamingo is not liable for network, GPS, or third-party outages. Accounts
-          violating these terms may be suspended or terminated. Delete your account anytime via
-          <a class="inline" href="../account-deletion/">Account &amp; Data Deletion</a> or in the app.
-          See our <a class="inline" href="../privacy-policy/">Privacy Policy</a> ·
-          <strong>flamingomap.app@gmail.com</strong>. Updated terms are published on this page, and continued use of Flamingo constitutes acceptance of the updated terms.
+          The service is provided <strong>“as is” and “as available.”</strong> Flamingo does not guarantee uninterrupted
+          access, pinpoint GPS/sensor accuracy, or error-free notification delivery. To the maximum extent permitted by
+          law, Flamingo is not liable for indirect or consequential damages or for network, GPS, device, or third-party outages.
+        </p>
+        <p>
+          Flamingo may update, modify, or discontinue features and may suspend or terminate accounts that violate these terms.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Governing Law, Severability, Account Deletion &amp; Contact</h2>
+        <p>
+          These terms are governed by the <strong>laws of the Republic of Türkiye</strong>, without prejudice to
+          mandatory consumer protection rights in your country of residence. If any provision is held invalid or
+          unenforceable, the remaining provisions stay in effect.
+        </p>
+        <p>
+          Delete your account anytime via <a class="inline" href="../account-deletion/">Account &amp; Data Deletion</a>
+          or inside the app. See our <a class="inline" href="../privacy-policy/">Privacy Policy</a> ·
+          <strong>flamingomap.app@gmail.com</strong>. Updated terms are published on this page, and continued use of
+          Flamingo constitutes acceptance of the updated terms.
         </p>
       </section>
     </main>
