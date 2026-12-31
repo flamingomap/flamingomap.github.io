@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flamingo — Hesap ve Veri Silme / Account Deletion</title>
+  <meta name="description" content="Flamingo mobil uygulaması hesabınızı ve ilişkili tüm verilerinizi kalıcı olarak nasıl silebileceğinizi öğrenin." />
+  <style>
+    :root {
+      --bg: #F6F8FC;
+      --surface: #FFFFFF;
+      --surface-soft: #F1F5FB;
+      --ink: #0F172A;
+      --muted: #475569;
+      --subtle: #64748B;
+      --blue: #1C54FF;
+      --blue-soft: #EFF6FF;
+      --blue-border: #DBEAFE;
+      --red: #DC2626;
+      --red-soft: #FEF2F2;
+      --red-border: #FECACA;
+      --border: #E2E8F0;
+      --radius-xl: 26px;
+      --radius-lg: 18px;
+      --radius-pill: 999px;
+      --shadow: 0 14px 36px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(28, 84, 255, 0.11), transparent 70%),
+        var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 56px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+      padding: 0 4px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: -0.4px;
+      color: var(--ink);
+    }
+
+    .brand-dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #287DFF, #1C54FF);
+      display: grid;
+      place-items: center;
+      color: #FFFFFF;
+      font-size: 16px;
+      font-weight: 800;
+      box-shadow: 0 6px 16px rgba(28, 84, 255, 0.28);
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: #E8EEF8;
+      padding: 3px;
+      border-radius: var(--radius-pill);
+      border: 1px solid #DCE5F2;
+      gap: 2px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background: #FFFFFF;
+      color: var(--ink);
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow);
+      padding: 28px 26px;
+      margin-bottom: 16px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      border: 1px solid var(--blue-border);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 27px;
+      line-height: 1.22;
+      letter-spacing: -0.6px;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      padding: 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      font-size: 13px;
+    }
+
+    .meta-label {
+      color: var(--subtle);
+      font-size: 11.5px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      margin-bottom: 2px;
+    }
+
+    .meta-value {
+      color: var(--ink);
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    h2 {
+      font-size: 18px;
+      letter-spacing: -0.3px;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+
+    .steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .steps li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 14px;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      font-size: 14.5px;
+      color: var(--ink);
+    }
+
+    .step-num {
+      flex: 0 0 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--blue);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      margin-top: 1px;
+    }
+
+    .pill-path {
+      display: inline-block;
+      background: #FFFFFF;
+      border: 1px solid #D5DEEA;
+      border-radius: 8px;
+      padding: 1px 7px;
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--ink);
+    }
+
+    .email-box {
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: var(--radius-lg);
+      background: var(--blue-soft);
+      border: 1px solid var(--blue-border);
+      font-size: 14px;
+      color: var(--ink);
+    }
+
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 12px;
+      background: var(--blue);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14.5px;
+      padding: 11px 20px;
+      border-radius: var(--radius-pill);
+      box-shadow: 0 8px 20px rgba(28, 84, 255, 0.25);
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      opacity: 0.94;
+      transform: translateY(-1px);
+    }
+
+    .data-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .data-list li {
+      position: relative;
+      padding-left: 22px;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    .data-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--blue);
+    }
+
+    .notice {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--red-soft);
+      border: 1px solid var(--red-border);
+      color: #7F1D1D;
+      font-size: 13.5px;
+    }
+
+    .notice strong {
+      color: var(--red);
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--subtle);
+      font-size: 12.5px;
+      margin-top: 22px;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (max-width: 520px) {
+      .card {
+        padding: 22px 18px;
+      }
+      h1 {
+        font-size: 23px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <a class="brand" href="../" style="text-decoration:none;color:inherit;">
+        <span class="brand-dot">F</span>
+        <span>Flamingo</span>
+      </a>
+      <nav style="display:flex;gap:12px;font-size:13px;font-weight:600;">
+        <a href="../privacy-policy/" style="color:var(--muted);text-decoration:none;">Gizlilik</a>
+        <a href="../terms/" style="color:var(--muted);text-decoration:none;">Koşullar</a>
+        <a href="../account-deletion/" style="color:var(--blue);text-decoration:none;">Hesap Silme</a>
+      </nav>
+      <div class="lang-toggle" role="tablist" aria-label="Language switcher">
+        <button class="lang-btn active" id="btn-tr" type="button" onclick="setLang('tr')">Türkçe</button>
+        <button class="lang-btn" id="btn-en" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- TURKISH -->
+    <main id="content-tr">
+      <section class="card">
+        <span class="badge">Google Play Hesap ve Veri Silme</span>
+        <h1>Flamingo Hesabını ve Verilerini Kalıcı Olarak Silme</h1>
+        <p class="lead">
+          Flamingo hesabınızı ve hesabınızla ilişkili tüm verileri dilediğiniz zaman uygulama içinden anında
+          veya uygulamayı sildiyseniz e-posta talebiyle kalıcı olarak silebilirsiniz.
+        </p>
+        <div class="meta-grid">
+          <div>
+            <div class="meta-label">Uygulama</div>
+            <div class="meta-value">Flamingo (com.flamingomap.app)</div>
+          </div>
+          <div>
+            <div class="meta-label">Geliştirici</div>
+            <div class="meta-value">Flamingo</div>
+          </div>
+          <div>
+            <div class="meta-label">Destek E-postası</div>
+            <div class="meta-value">flamingomap.app@gmail.com</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>1. Uygulama İçinden Anında Silme (Önerilen)</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <span>Flamingo uygulamasını açın ve sağ üstten <span class="pill-path">Profil</span> ekranına girin.</span>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <span><span class="pill-path">Hesap</span> (veya <span class="pill-path">Gizlilik ve Güvenlik</span>) bölümünü açın.</span>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <span><span class="pill-path">Hesabı kalıcı olarak sil</span> seçeneğine dokunun ve onay penceresinde silme işlemini onaylayın.</span>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <span>Hesabınız ve ilişkili bulut verileriniz anında kalıcı olarak silinir ve oturumunuz kapatılır.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>2. Uygulama Yüklü Değilse Web / E-posta ile Silme Talebi</h2>
+        <p class="lead" style="margin-bottom: 10px;">
+          Uygulamaya erişemiyorsanız veya cihazınızdan kaldırdıysanız, Flamingo’ya kayıtlı e-posta adresinizden
+          aşağıdaki destek adresine hesap silme talebi gönderebilirsiniz:
+        </p>
+        <div class="email-box">
+          <div><strong>Alıcı:</strong> flamingomap.app@gmail.com</div>
+          <div><strong>Konu:</strong> Flamingo Hesap Silme Talebi</div>
+          <div style="margin-top: 6px; color: var(--muted);">
+            Kimlik doğrulaması sonrası hesabınız ve tüm verileriniz en geç <strong>7 iş günü</strong> içinde kalıcı olarak silinir ve size onay e-postası gönderilir.
+          </div>
+          <a class="cta-btn" href="mailto:flamingomap.app@gmail.com?subject=Flamingo%20Hesap%20Silme%20Talebi&body=Merhaba%2C%0A%0AFlamingo%20uygulamas%C4%B1ndaki%20hesab%C4%B1m%C4%B1n%20ve%20ili%C5%9Fkili%20t%C3%BCm%20verilerimin%20kal%C4%B1c%C4%B1%20olarak%20silinmesini%20talep%20ediyorum.%0A%0AKay%C4%B1tl%C4%B1%20e-posta%20adresim%3A%20">
+            Hesap Silme E-postası Gönder
+          </a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. Hangi Veriler Silinir ve Saklama Süresi Nedir?</h2>
+        <ul class="data-list">
+          <li><strong>Hesap ve profil bilgileri:</strong> Kimlik doğrulama kaydı (Google/E-posta), ad, kullanıcı adı, profil fotoğrafı ve uygulama tercihleri kalıcı olarak silinir.</li>
+          <li><strong>Konum ve hareket verileri:</strong> Son canlı konum kaydı, 24 saatlik rota geçmişi, kaydedilen yer işaretleri (Ev/İş/Okul) ve varış/ayrılış olayları kalıcı olarak silinir.</li>
+          <li><strong>Grup ve güvenlik verileri:</strong> Grup üyelikleri, bekleyen davetler, SOS acil durum kayıtları, düşük pil uyarıları, SHA-256 rehber özeti ve Pano içerikleri silinir.</li>
+          <li><strong>Kısmi veri silme:</strong> Hesabınızı silmeden yalnızca canlı konum paylaşımını durdurabilir, yer işaretlerini veya grup üyeliklerini uygulama içinden silebilirsiniz.</li>
+        </ul>
+        <div class="notice">
+          <strong>Saklama ve Geri Döndürülemezlik:</strong> Hesap silme işlemi kalıcıdır ve geri alınamaz. Uygulama içinden silinen veriler aktif veritabanından <strong>anında</strong> kaldırılır; şifreli sistem yedeklerindeki kopyalar en fazla <strong>30 gün</strong> içinde otomatik olarak temizlenir. Yasal yükümlülük gerektiren haller dışında hiçbir kişisel veri saklanmaz.
+        </div>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="content-en" class="hidden">
+      <section class="card">
+        <span class="badge">Google Play Account &amp; Data Deletion</span>
+        <h1>Delete Your Flamingo Account and Data</h1>
+        <p class="lead">
+          You can permanently delete your Flamingo account and all associated personal data directly inside
+          the app at any time, or submit a deletion request by email if you no longer have the app installed.
+        </p>
+        <div class="meta-grid">
+          <div>
+            <div class="meta-label">App</div>
+            <div class="meta-value">Flamingo (com.flamingomap.app)</div>
+          </div>
+          <div>
+            <div class="meta-label">Developer</div>
+            <div class="meta-value">Flamingo</div>
+          </div>
+          <div>
+            <div class="meta-label">Support Email</div>
+            <div class="meta-value">flamingomap.app@gmail.com</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>1. Delete Instantly Inside the App (Recommended)</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <span>Open the Flamingo app and tap <span class="pill-path">Profil</span> (Profile) in the top-right corner.</span>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <span>Open <span class="pill-path">Hesap</span> (Account) or <span class="pill-path">Gizlilik ve Güvenlik</span> (Privacy &amp; Security).</span>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <span>Tap <span class="pill-path">Hesabı kalıcı olarak sil</span> (Permanently delete account) and confirm in the dialog.</span>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <span>Your authentication account and all associated cloud data are deleted immediately and you are signed out.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="card">
+        <h2>2. Request Account Deletion Without the App</h2>
+        <p class="lead" style="margin-bottom: 10px;">
+          If you uninstalled Flamingo or cannot sign in, email us from the email address registered to your Flamingo account:
+        </p>
+        <div class="email-box">
+          <div><strong>To:</strong> flamingomap.app@gmail.com</div>
+          <div><strong>Subject:</strong> Flamingo Account Deletion Request</div>
+          <div style="margin-top: 6px; color: var(--muted);">
+            Once ownership is verified, your account and all associated data will be permanently deleted within <strong>7 business days</strong>, and we will send a confirmation email.
+          </div>
+          <a class="cta-btn" href="mailto:flamingomap.app@gmail.com?subject=Flamingo%20Account%20Deletion%20Request&body=Hello%2C%0A%0APlease%20permanently%20delete%20my%20Flamingo%20account%20and%20all%20associated%20data.%0A%0ARegistered%20email%3A%20">
+            Send Deletion Request Email
+          </a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>3. Data Deleted and Retention Policy</h2>
+        <ul class="data-list">
+          <li><strong>Account &amp; profile data:</strong> Authentication credentials (Google/Email), display name, username, avatar, and app settings are permanently deleted.</li>
+          <li><strong>Location &amp; activity data:</strong> Live location, 24-hour route history, saved places (Home/Work/School), and arrival/departure events are permanently deleted.</li>
+          <li><strong>Group &amp; safety data:</strong> Group memberships, pending invitations, SOS alerts, low-battery alerts, SHA-256 contact hashes, and shared Pano items are deleted.</li>
+          <li><strong>Partial deletion:</strong> Without deleting your account, you can pause/disable location sharing, remove saved places, or leave groups at any time inside the app.</li>
+        </ul>
+        <div class="notice">
+          <strong>Retention &amp; Permanence:</strong> Account deletion is permanent and irreversible. In-app deletion removes your records from the active database <strong>immediately</strong>; encrypted automated database backups are purged automatically within <strong>30 days</strong>. No personal data is retained except where required by law.
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      Flamingo · com.flamingomap.app · flamingomap.app@gmail.com
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var tr = document.getElementById('content-tr');
+      var en = document.getElementById('content-en');
+      var btnTr = document.getElementById('btn-tr');
+      var btnEn = document.getElementById('btn-en');
+      if (lang === 'en') {
+        tr.classList.add('hidden');
+        en.classList.remove('hidden');
+        btnTr.classList.remove('active');
+        btnEn.classList.add('active');
+        document.documentElement.lang = 'en';
+      } else {
+        en.classList.add('hidden');
+        tr.classList.remove('hidden');
+        btnEn.classList.remove('active');
+        btnTr.classList.add('active');
+        document.documentElement.lang = 'tr';
+      }
+    }
+  </script>
+</body>
+</html>
