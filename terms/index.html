@@ -60,12 +60,13 @@
       display: inline-flex; align-items: center;
       padding: 5px 11px; border-radius: var(--radius-pill);
       background: var(--blue-soft); border: 1px solid var(--blue-border);
-      color: var(--blue); font-size: 12px; font-weight: 700; margin-bottom: 14px;
+      color: var(--blue); font-size: 12px; font-weight: 700; margin-bottom: 12px;
     }
-    h1 { font-size: 25px; letter-spacing: -0.03em; line-height: 1.25; margin-bottom: 10px; }
-    h2 { font-size: 17px; letter-spacing: -0.015em; margin-bottom: 10px; }
+    h1 { font-size: 25px; letter-spacing: -0.03em; line-height: 1.25; margin-bottom: 8px; }
+    h2 { font-size: 16.5px; letter-spacing: -0.015em; margin-bottom: 10px; }
     p, li { color: var(--muted); font-size: 14.5px; }
-    ul { padding-left: 18px; display: grid; gap: 7px; }
+    ul { padding-left: 18px; display: grid; gap: 6px; }
+    .meta-line { font-size: 13px; color: var(--subtle); font-weight: 600; margin-top: 10px; }
     .warn {
       margin-top: 12px; padding: 13px 15px; border-radius: 14px;
       background: var(--red-soft); border: 1px solid var(--red-border);
@@ -99,17 +100,15 @@
       <section class="card">
         <span class="badge">Hüküm ve Koşullar · 31 Aralık 2026</span>
         <h1>Flamingo Hüküm ve Koşullar</h1>
-        <p>
-          <strong>Flamingo</strong> (<strong>com.flamingomap.app</strong>) uygulamasını kullanarak aşağıdaki temel
-          koşulları kabul etmiş olursun.
-        </p>
+        <p>Flamingo uygulamasını kullanarak aşağıdaki koşulları kabul etmiş olursun.</p>
+        <div class="meta-line">Flamingo (com.flamingomap.app) · flamingomap.app@gmail.com</div>
       </section>
 
       <section class="card">
-        <h2>1. Karşılıklı Rıza ve Gözetleme Yasağı</h2>
+        <h2>1. Yaş Sınırı, Karşılıklı Rıza ve Gözetleme Yasağı</h2>
         <p>
-          Flamingo, aile ve yakın arkadaşların <strong>karşılıklı bilgi ve açık rızayla</strong> canlı konum ve
-          güvenlik bilgisi paylaşması için tasarlanmıştır.
+          Flamingo’yu kullanmak için en az <strong>13 yaşında</strong> olmalısın (yerel hukuk gerektiriyorsa veli onayıyla).
+          Uygulama, aile ve arkadaşların <strong>karşılıklı bilgi ve açık rızayla</strong> canlı konum paylaşması içindir.
         </p>
         <div class="warn">
           Başkalarının bilgisi veya izni olmadan gizli takip, gözetleme veya rahatsız etme amacıyla kullanmak
@@ -118,9 +117,10 @@
       </section>
 
       <section class="card">
-        <h2>2. Acil Durum (SOS) Sorumluluk Sınırı</h2>
+        <h2>2. Acil Durum (SOS) Sorumluluk Sınırı ve Hukuka Uygunluk</h2>
         <p>
-          SOS uyarısı ve isteğe bağlı çevre sesi yalnızca seçtiğin grup veya kişilere internet üzerinden iletilir.
+          SOS ve isteğe bağlı çevre sesi yalnızca gerçek güvenlik/acil durumlarda, yürürlükteki hukuka uygun olarak
+          kullanılmalı ve seçili kişilere internet üzerinden bildirim göndermekle sınırlıdır.
         </p>
         <div class="warn">
           Flamingo <strong>112 veya resmi acil servisleri aramaz</strong> ve bunların yerine geçmez. Bildirim teslimi
@@ -129,30 +129,30 @@
       </section>
 
       <section class="card">
-        <h2>3. Sürüş Güvenliği ve Pano İçerikleri</h2>
+        <h2>3. Kabul Edilebilir Kullanım ve Hesap Güvenliği</h2>
         <ul>
           <li>Sürüş sırasında telefonu kullanmamak ve trafik kurallarına uymak kullanıcının sorumluluğundadır.</li>
-          <li>Hız, sert fren ve konum bilgileri tahmini sensör verileridir; resmi ölçüm yerine geçmez.</li>
-          <li>Pano’da paylaşılan not ve görsellerden içerik sahibi sorumludur; yasa dışı veya zararlı içerik yasaktır.</li>
+          <li>Pano’da paylaşılan içeriklerden içerik sahibi sorumludur; yasa dışı veya zararlı içerik yasaktır.</li>
+          <li>Hesabını ve grup davet kodlarını yalnızca güvendiğin kişilerle paylaş.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>4. Hesap Güvenliği ve Silme</h2>
+        <h2>4. Üçüncü Taraf Hizmetler ve Reklamlar</h2>
         <p>
-          Hesabını ve grup davet kodlarını yalnızca güvendiğin kişilerle paylaş. Hesabını istediğin an uygulama
-          içinden veya <a class="inline" href="../account-deletion/">Hesap ve Veri Silme</a> sayfasından silebilirsin.
+          Flamingo ücretsizdir ve isteğe bağlı ödüllü reklamlar (Google AdMob) içerebilir. Harita özellikleri ayrıca
+          <a class="inline" href="https://maps.google.com/help/terms_maps" target="_blank" rel="noopener">Google Haritalar Ek Hizmet Şartları</a>’na tabidir.
         </p>
       </section>
 
       <section class="card">
-        <h2>5. Reklamlar, Sorumluluk ve İletişim</h2>
+        <h2>5. Sorumluluk, Hesap Silme ve İletişim</h2>
         <p>
-          Flamingo ücretsizdir ve isteğe bağlı ödüllü reklamlar (Google AdMob) içerebilir. Uygulama tasarımı ve yazılımı
-          <strong>Flamingo</strong>’ya aittir. Yasal sınırlar içinde ağ, GPS veya üçüncü taraf kesintilerinden
-          sorumluluk kabul edilmez. Detaylı veri politikası için
-          <a class="inline" href="../privacy-policy/">Gizlilik Politikası</a> sayfasını incele.
-          İletişim: <strong>flamingomap.app@gmail.com</strong>
+          Yasal sınırlar içinde ağ, GPS veya üçüncü taraf kesintilerinden sorumluluk kabul edilmez. Koşulların ihlali
+          halinde hesap askıya alınabilir veya kapatılabilir. Hesabını istediğin an
+          <a class="inline" href="../account-deletion/">Hesap ve Veri Silme</a> sayfasından veya uygulama içinden silebilirsin.
+          Veri işleme detayları için: <a class="inline" href="../privacy-policy/">Gizlilik Politikası</a> ·
+          <strong>flamingomap.app@gmail.com</strong>
         </p>
       </section>
     </main>
@@ -162,16 +162,15 @@
       <section class="card">
         <span class="badge">Terms of Use · December 31, 2026</span>
         <h1>Flamingo Terms of Use</h1>
-        <p>
-          By using <strong>Flamingo</strong> (<strong>com.flamingomap.app</strong>), you agree to the terms below.
-        </p>
+        <p>By using Flamingo, you agree to the terms below.</p>
+        <div class="meta-line">Flamingo (com.flamingomap.app) · flamingomap.app@gmail.com</div>
       </section>
 
       <section class="card">
-        <h2>1. Mutual Consent &amp; Anti-Stalking</h2>
+        <h2>1. Minimum Age, Mutual Consent &amp; Anti-Stalking</h2>
         <p>
-          Flamingo is built for families and close friends to share live location and safety alerts with
-          <strong>mutual knowledge and explicit consent</strong>.
+          You must be at least <strong>13 years old</strong> to use Flamingo (with parental consent where required by law).
+          The app is built for families and friends to share location with <strong>mutual knowledge and explicit consent</strong>.
         </p>
         <div class="warn">
           Using Flamingo to secretly track, monitor, or harass anyone without their consent is strictly prohibited
@@ -180,9 +179,10 @@
       </section>
 
       <section class="card">
-        <h2>2. Emergency (SOS) Disclaimer</h2>
+        <h2>2. Emergency (SOS) Disclaimer &amp; Lawful Use</h2>
         <p>
-          SOS alerts and optional ambient audio notify only your selected recipients over the internet.
+          SOS and optional ambient audio must be used only in genuine safety situations in compliance with applicable law,
+          and notify selected recipients over the internet only.
         </p>
         <div class="warn">
           Flamingo <strong>does not call 112 / 911 or official emergency services</strong> and does not replace them.
@@ -191,29 +191,30 @@
       </section>
 
       <section class="card">
-        <h2>3. Driving Safety &amp; Pano Content</h2>
+        <h2>3. Acceptable Use &amp; Account Security</h2>
         <ul>
-          <li>Do not use your phone while driving; obey all traffic laws.</li>
-          <li>Speed, harsh braking, and location values are sensor estimates only.</li>
-          <li>You are responsible for notes and media you share on Pano. Illegal or abusive content is prohibited.</li>
+          <li>Do not use your phone while driving; follow all traffic laws.</li>
+          <li>You are responsible for content you post on Pano; illegal or harmful content is prohibited.</li>
+          <li>Share invite codes only with trusted people.</li>
         </ul>
       </section>
 
       <section class="card">
-        <h2>4. Account Security &amp; Deletion</h2>
+        <h2>4. Third-Party Services &amp; Ads</h2>
         <p>
-          Share invite codes only with trusted people. You can permanently delete your account inside the app or via
-          our <a class="inline" href="../account-deletion/">Account &amp; Data Deletion</a> page.
+          Flamingo is free and may show optional rewarded ads (Google AdMob). Map features are also subject to
+          <a class="inline" href="https://maps.google.com/help/terms_maps" target="_blank" rel="noopener">Google Maps/Earth Additional Terms</a>.
         </p>
       </section>
 
       <section class="card">
-        <h2>5. Ads, Liability &amp; Contact</h2>
+        <h2>5. Liability, Account Deletion &amp; Contact</h2>
         <p>
-          Flamingo is free and may show optional rewarded ads (Google AdMob). The app design and software belong to
-          <strong>Flamingo</strong>. To the extent permitted by law, Flamingo is not liable for network, GPS, or
-          third-party outages. See our <a class="inline" href="../privacy-policy/">Privacy Policy</a> for data details.
-          Contact: <strong>flamingomap.app@gmail.com</strong>
+          To the extent permitted by law, Flamingo is not liable for network, GPS, or third-party outages. Accounts
+          violating these terms may be suspended or terminated. Delete your account anytime via
+          <a class="inline" href="../account-deletion/">Account &amp; Data Deletion</a> or in the app.
+          See our <a class="inline" href="../privacy-policy/">Privacy Policy</a> ·
+          <strong>flamingomap.app@gmail.com</strong>
         </p>
       </section>
     </main>
