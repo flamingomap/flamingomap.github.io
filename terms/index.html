@@ -87,9 +87,9 @@
         <span>Flamingo</span>
       </a>
       <nav class="nav-links" aria-label="Links">
-        <a href="../privacy-policy/">Gizlilik</a>
-        <a class="active" href="../terms/">Koşullar</a>
-        <a href="../account-deletion/">Hesap Silme</a>
+        <a id="nav-privacy" href="../privacy-policy/">Gizlilik</a>
+        <a id="nav-terms" class="active" href="../terms/">Koşullar</a>
+        <a id="nav-deletion" href="../account-deletion/">Hesap Silme</a>
       </nav>
       <div class="lang-toggle" role="tablist" aria-label="Language">
         <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">TR</button>
@@ -299,16 +299,33 @@
       var en = document.getElementById('content-en');
       var btnTr = document.getElementById('btn-tr');
       var btnEn = document.getElementById('btn-en');
+      var navPrivacy = document.getElementById('nav-privacy');
+      var navTerms = document.getElementById('nav-terms');
+      var navDeletion = document.getElementById('nav-deletion');
       if (lang === 'en') {
         tr.classList.add('hidden'); en.classList.remove('hidden');
         btnTr.classList.remove('active'); btnEn.classList.add('active');
+        if (navPrivacy) navPrivacy.textContent = 'Privacy';
+        if (navTerms) navTerms.textContent = 'Terms';
+        if (navDeletion) navDeletion.textContent = 'Account Deletion';
         document.documentElement.lang = 'en';
       } else {
         en.classList.add('hidden'); tr.classList.remove('hidden');
         btnEn.classList.remove('active'); btnTr.classList.add('active');
+        if (navPrivacy) navPrivacy.textContent = 'Gizlilik';
+        if (navTerms) navTerms.textContent = 'Koşullar';
+        if (navDeletion) navDeletion.textContent = 'Hesap Silme';
         document.documentElement.lang = 'tr';
       }
     }
+    (function () {
+      try {
+        var q = new URLSearchParams(window.location.search).get('lang');
+        if (q === 'en' || q === 'tr') { setLang(q); return; }
+        var nav = (navigator.language || navigator.userLanguage || 'tr').toLowerCase();
+        if (!nav.startsWith('tr')) setLang('en');
+      } catch (e) {}
+    })();
   </script>
 </body>
 </html>
