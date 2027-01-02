@@ -200,6 +200,14 @@
         document.documentElement.lang = 'tr';
       }
     }
+    (function () {
+      try {
+        var q = new URLSearchParams(window.location.search).get('lang');
+        if (q === 'en' || q === 'tr') { setLang(q); return; }
+        var nav = (navigator.language || navigator.userLanguage || 'tr').toLowerCase();
+        if (!nav.startsWith('tr')) setLang('en');
+      } catch (e) {}
+    })();
   </script>
 </body>
 </html>
